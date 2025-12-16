@@ -1,0 +1,25 @@
+# DataFlowX - Production-Ready ETL Pipeline
+# Business Intelligence Intern Project
+
+# Core ETL Dependencies
+pandas==2.1.4
+numpy==1.26.2
+
+# Data Generation & Mocking
+Faker==22.0.0
+
+# Data Validation
+great-expectations==0.18.8
+
+# Database (SQLite is built-in with Python 3)
+# For production PostgreSQL support:
+# psycopg2-binary>=2.9.0
+# sqlalchemy>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.1.0

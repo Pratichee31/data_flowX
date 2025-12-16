@@ -1,0 +1,950 @@
+order_id,order_date,customer_id,customer_name,product_id,product_name,quantity,unit_price,region,sales_rep,status,total_revenue
+ORD-000353,2025-03-07,CUST-3079,James Ford,PROD-867,Mouse,2,1545.15,North,Melissa Hernandez,Shipped,3090.3
+ORD-000690,2024-10-23,CUST-8132,Mary Ferguson,PROD-680,Headphones,9,1391.32,South,Taylor Orr,Completed,12521.88
+ORD-000486,2024-12-07,CUST-7626,John Byrd,PROD-543,Headphones,1,785.11,North,Jennifer Garcia,Completed,785.11
+ORD-000389,2024-08-16,CUST-6742,Edwin Reyes,PROD-362,Desktop,1,105.81,West,Shelly May,Cancelled,105.81
+ORD-000032,2024-04-24,CUST-9565,John Hancock,PROD-423,Mouse,4,1342.75,East,Carmen Smith,Pending,5371.0
+ORD-000443,2025-01-28,CUST-9095,Toni Brooks,PROD-252,Desktop,9,159.35,North,Jennifer Garcia,Shipped,1434.15
+ORD-000199,2025-08-03,CUST-2929,Mr. Chad Jones,PROD-368,Mouse,8,437.0,Central,Ashley Wise,Shipped,3496.0
+ORD-000426,2025-09-01,CUST-4641,Barbara Brown,PROD-463,Keyboard,5,846.74,East,Courtney Gonzalez,Shipped,4233.7
+ORD-000108,2024-08-11,CUST-9903,Samantha Morse,PROD-486,Printer,6,1740.51,South,John Torres,Cancelled,10443.06
+ORD-000715,2024-07-31,CUST-6653,Marie Hall,PROD-155,Mouse,2,114.52,West,William Garcia,Cancelled,229.04
+ORD-000553,2025-08-10,CUST-4212,Cheryl Cole,PROD-249,Monitor,8,1613.28,South,Mrs. Tonya Moss,Cancelled,12906.24
+ORD-000676,2025-11-14,CUST-1755,Michael Hansen,PROD-205,Router,5,54.74,East,Katherine Knight,Pending,273.7
+ORD-000159,2025-11-21,CUST-6724,Kelly Ellis,PROD-459,Monitor,4,214.58,East,Amy Mendoza,Pending,858.32
+ORD-000476,2025-03-30,CUST-6866,Chelsea Lewis,PROD-174,Headphones,9,447.72,South,Natalie Malone,Completed,4029.48
+ORD-000424,2024-02-25,CUST-6873,Tracy Foster,PROD-619,Mouse,3,1682.87,Central,Edwin Wilkins,Pending,5048.61
+ORD-000962,2025-09-23,CUST-2659,Unknown Customer,PROD-447,Laptop,8,1039.25,Central,Jay Thomas,Pending,8314.0
+ORD-000618,2024-07-26,CUST-8245,Richard Dixon,PROD-738,Monitor,8,99.31,South,Lisa Craig,Pending,794.48
+ORD-000484,2025-05-29,CUST-3519,Thomas Holland,PROD-124,Printer,6,85.39,North,Alejandra King,Completed,512.34
+ORD-000885,2025-02-25,CUST-8371,Mary Spence,PROD-738,Mouse,6,1933.77,South,Jerry Cantrell,Pending,11602.62
+ORD-000651,2024-02-19,CUST-8794,Luke Miller,PROD-564,Webcam,8,168.02,Central,Jean Perez,Completed,1344.16
+ORD-000245,2025-04-17,CUST-1111,Maria Turner,PROD-367,Webcam,4,899.0,East,Robert Sullivan,Shipped,3596.0
+ORD-000848,2025-09-18,CUST-4857,Hannah Smith,PROD-404,Keyboard,3,1832.62,East,Bruce Moreno,Cancelled,5497.86
+ORD-000983,2024-10-29,CUST-7963,Alyssa Cherry,PROD-486,Cable,3,1871.64,East,Jerry Wright,Shipped,5614.92
+ORD-000829,2025-08-18,CUST-5478,Darrell Cruz,PROD-168,Cable,9,955.78,South,Penny Martinez,Shipped,8602.02
+ORD-000571,2025-02-03,CUST-1118,Paul Robles,PROD-661,Headphones,4,829.35,Central,Elizabeth Walters,Cancelled,3317.4
+ORD-000060,2024-11-07,CUST-6238,Jamie Adkins,PROD-653,Desktop,3,310.15,West,Keith Sullivan,Pending,930.45
+ORD-000071,2024-07-25,CUST-4249,George Orozco,PROD-177,Cable,4,212.78,East,Chris Reyes,Completed,851.12
+ORD-000345,2025-03-08,CUST-5842,Erika Ramirez,PROD-761,Laptop,4,994.83,North,Holly Frederick,Pending,3979.32
+ORD-000185,2024-04-13,CUST-8702,Mary Thompson,PROD-144,Webcam,6,514.76,North,Kathleen Webster,Shipped,3088.56
+ORD-000142,2025-11-25,CUST-7105,Karen Drake,PROD-931,Monitor,9,129.36,Central,Gina Wilson,Shipped,1164.24
+ORD-000391,2025-04-17,CUST-4695,Unknown Customer,PROD-266,Printer,1,1600.4,North,Daniel Mosley,Shipped,1600.4
+ORD-000492,2025-04-25,CUST-5140,Susan Powers,PROD-298,Desktop,3,1345.25,Central,Sarah Pittman,Completed,4035.75
+ORD-000827,2024-04-10,CUST-2234,April Johnson,PROD-960,Router,4,581.84,North,Christian Rivera,Shipped,2327.36
+ORD-000750,2024-12-04,CUST-8947,Heather Johnson,PROD-627,Desktop,2,1791.21,West,Erica Merritt,Shipped,3582.42
+ORD-000552,2024-06-09,CUST-3148,Michele Holland,PROD-689,Keyboard,2,1444.42,South,Kimberly Morrison,Cancelled,2888.84
+ORD-000987,2025-07-20,CUST-2243,Abigail Wagner,PROD-467,Desktop,5,1686.78,Central,William Lambert,Completed,8433.9
+ORD-000322,2025-05-23,CUST-5389,Todd White,PROD-893,Router,6,1088.67,North,Kelly Allen,Cancelled,6532.02
+ORD-000731,2024-05-22,CUST-2485,Andrea Ho,PROD-474,Router,6,170.11,West,Dr. Katherine Nguyen,Shipped,1020.66
+ORD-000678,2024-02-08,CUST-3580,Joanna Weiss,PROD-380,Desktop,1,1917.01,Central,Jordan Parsons,Completed,1917.01
+ORD-000654,2024-03-30,CUST-2436,Melissa Thompson,PROD-150,Desktop,7,1987.53,South,Lynn Fields,Shipped,13912.71
+ORD-000077,2024-01-06,CUST-5232,Leslie Alvarado,PROD-448,Mouse,10,1405.36,East,Jeffrey Camacho,Completed,14053.6
+ORD-000193,2024-10-01,CUST-6262,Jasmine Schroeder,PROD-205,Desktop,6,1325.23,East,Amy Mccoy,Cancelled,7951.38
+ORD-000087,2025-04-23,CUST-4697,Julia Hernandez,PROD-894,Router,7,906.52,West,Joseph Santos,Shipped,6345.64
+ORD-000459,2025-03-27,CUST-4122,Mr. Daniel Little,PROD-833,Headphones,2,1516.73,North,Kara Wilson,Completed,3033.46
+ORD-000472,2025-04-02,CUST-9955,Christopher Powell,PROD-856,Cable,4,1554.53,South,Melanie Morales,Shipped,6218.12
+ORD-000919,2025-01-30,CUST-7974,Corey Campbell,PROD-948,Webcam,2,193.57,West,Kimberly Beltran,Pending,387.14
+ORD-000310,2025-11-20,CUST-4053,Tyler Smith,PROD-755,Webcam,7,68.09,Central,Tonya Wilson,Pending,476.63
+ORD-000744,2024-03-17,CUST-8798,Toni Smith,PROD-808,Monitor,4,294.74,East,Alexandria Jimenez,Cancelled,1178.96
+ORD-000874,2024-09-10,CUST-5412,Jonathan Gallegos,PROD-708,Laptop,6,1939.84,Central,Joseph Bryan,Cancelled,11639.04
+ORD-000399,2025-04-18,CUST-1731,Pamela Henderson,PROD-369,Printer,8,534.17,East,Martin Medina,Completed,4273.36
+ORD-000617,2025-08-08,CUST-4120,Margaret Gonzales,PROD-428,Headphones,10,1314.27,East,Matthew Lara,Pending,13142.7
+ORD-000050,2024-04-21,CUST-7691,Rita Keith,PROD-434,Webcam,5,1113.28,South,Norman Cook,Cancelled,5566.4
+ORD-000200,2025-09-25,CUST-9047,Kelsey Stanley,PROD-304,Desktop,3,1707.12,West,Lisa Harper,Pending,5121.36
+ORD-000599,2024-07-24,CUST-6864,Claire Obrien,PROD-790,Printer,7,1766.82,South,John Robinson,Pending,12367.74
+ORD-000970,2024-08-19,CUST-1060,Pamela Sullivan,PROD-754,Keyboard,4,938.41,South,Sean Morrow,Pending,3753.64
+ORD-000883,2025-06-21,CUST-7766,Catherine Thompson,PROD-196,Printer,10,1627.52,East,Summer Bauer,Shipped,16275.2
+ORD-000498,2024-10-29,CUST-2783,Dr. Victoria Thomas,PROD-279,Cable,2,1685.17,South,Catherine Miller,Pending,3370.34
+ORD-000604,2025-05-12,CUST-5945,Larry Carey,PROD-106,Mouse,4,437.5,East,Patricia Banks,Completed,1750.0
+ORD-000011,2025-08-10,CUST-8517,Rodney Trujillo,PROD-246,Mouse,3,500.79,Central,Austin Gentry,Shipped,1502.37
+ORD-000889,2024-12-23,CUST-8295,Brenda Pierce,PROD-596,Printer,1,1720.99,Central,James Randall,Pending,1720.99
+ORD-000671,2025-04-21,CUST-5958,Adrian Bauer,PROD-321,Router,5,358.28,East,Jennifer Sanchez,Completed,1791.4
+ORD-000938,2025-02-25,CUST-2663,Katie Myers,PROD-352,Router,3,616.18,West,Wesley Jensen MD,Cancelled,1848.54
+ORD-000929,2025-06-23,CUST-6060,Linda Avila,PROD-674,Desktop,9,179.45,Central,Terri Kelly,Completed,1615.05
+ORD-000558,2024-10-25,CUST-5694,Daniel Lewis,PROD-574,Monitor,3,1284.76,East,Isaac Robinson,Cancelled,3854.28
+ORD-000637,2025-06-13,CUST-9051,Holly Morales,PROD-585,Monitor,3,394.59,North,Kenneth Krause,Cancelled,1183.77
+ORD-000834,2024-01-05,CUST-3420,Leslie Burns,PROD-346,Monitor,5,1689.8,West,Joshua Parker,Shipped,8449.0
+ORD-000372,2024-09-12,CUST-8096,Angie Grimes,PROD-941,Webcam,8,68.67,West,Robert Clark,Pending,549.36
+ORD-000835,2025-02-03,CUST-2055,Robin Levy,PROD-749,Keyboard,7,541.2,East,Gerald Morgan,Pending,3788.4
+ORD-000583,2025-11-04,CUST-8113,Monica Mcclain,PROD-432,Laptop,3,1590.84,Central,Lynn Hess,Completed,4772.52
+ORD-000334,2024-10-03,CUST-1793,Michael Guerrero,PROD-147,Desktop,8,42.4,South,Luke Yates,Cancelled,339.2
+ORD-000946,2025-10-05,CUST-2270,Angela Jefferson,PROD-651,Laptop,8,1347.77,East,Derek Evans,Cancelled,10782.16
+ORD-000211,2025-09-25,CUST-1496,Todd Lynch,PROD-609,Router,5,1287.4,East,Ricardo Young,Cancelled,6437.0
+ORD-000681,2024-04-14,CUST-1826,Erica Davidson,PROD-208,Webcam,1,181.38,West,Joseph Jones,Pending,181.38
+ORD-000458,2025-02-15,CUST-7704,Brittany Ward,PROD-209,Mouse,10,399.88,North,Edward Stanley,Cancelled,3998.8
+ORD-000089,2025-10-08,CUST-5335,Timothy Ramirez,PROD-776,Desktop,3,487.33,Central,Paul Hudson,Completed,1461.99
+ORD-000880,2024-10-31,CUST-9115,Mary Buchanan,PROD-639,Router,2,588.5,West,Mr. Joseph Kelley,Completed,1177.0
+ORD-000351,2025-05-16,CUST-2083,Matthew Williams,PROD-417,Webcam,1,125.23,North,Miss Jennifer Goodwin,Cancelled,125.23
+ORD-000219,2025-08-10,CUST-6992,Amanda Harris,PROD-882,Webcam,6,100.03,North,Stacey Stewart,Pending,600.18
+ORD-000414,2024-05-16,CUST-8308,Kimberly Flynn,PROD-281,Printer,10,1107.15,East,Timothy Johnson,Pending,11071.5
+ORD-000278,2024-08-04,CUST-7739,Ashley Bird,PROD-112,Laptop,9,1447.16,Central,William Daniels,Shipped,13024.44
+ORD-000960,2024-06-17,CUST-8075,Nicholas Fitzpatrick,PROD-167,Desktop,1,1122.92,East,Sandra Herring,Cancelled,1122.92
+ORD-000926,2025-05-22,CUST-6534,Jeffrey Barrett,PROD-900,Webcam,8,1670.58,Central,Charles Morales,Pending,13364.64
+ORD-000214,2024-09-16,CUST-3142,Jason Beck,PROD-878,Headphones,9,1127.69,East,William Jones,Pending,10149.21
+ORD-000097,2024-03-04,CUST-8141,Elizabeth Ward,PROD-750,Printer,2,945.32,West,Michael Martinez,Shipped,1890.64
+ORD-000079,2025-07-23,CUST-9041,Jennifer Conley,PROD-558,Laptop,2,595.53,West,Paul Williams,Pending,1191.06
+ORD-000704,2025-07-17,CUST-9948,James Miller,PROD-690,Headphones,1,1956.68,Central,Patricia Anderson,Cancelled,1956.68
+ORD-000137,2025-07-17,CUST-9543,Susan Mcgee,PROD-408,Printer,1,131.04,West,Stephanie Parsons,Cancelled,131.04
+ORD-000209,2025-09-28,CUST-3526,Gabriela Thomas,PROD-275,Cable,10,681.86,Central,Thomas Kennedy,Completed,6818.6
+ORD-000523,2024-02-04,CUST-4365,Ernest Bush,PROD-804,Headphones,7,730.92,South,Patricia Ray,Cancelled,5116.44
+ORD-000838,2023-12-31,CUST-5468,Thomas Williams,PROD-239,Laptop,5,1581.44,East,Bianca Jackson,Pending,7907.2
+ORD-000733,2024-10-18,CUST-6886,Natalie Wheeler,PROD-598,Desktop,8,1473.3,South,Sheri Buchanan,Completed,11786.4
+ORD-000569,2025-03-15,CUST-5973,Ryan Howard,PROD-110,Laptop,9,1632.61,South,Donna Jennings,Shipped,14693.49
+ORD-000261,2025-08-16,CUST-7590,Laura Perez,PROD-549,Keyboard,9,442.37,North,John Warren,Pending,3981.33
+ORD-000468,2025-11-26,CUST-7920,Angie Hawkins,PROD-927,Laptop,9,221.88,West,Unassigned,Pending,1996.92
+ORD-000040,2024-03-03,CUST-8007,Daniel Baker,PROD-674,Laptop,2,159.74,South,Shirley Suarez,Completed,319.48
+ORD-000031,2024-03-02,CUST-2312,Zachary Huff,PROD-971,Monitor,2,1194.12,South,Tammy Allison,Cancelled,2388.24
+ORD-000698,2025-11-14,CUST-1510,Laura Velez,PROD-340,Webcam,10,794.59,East,Elizabeth Cross,Cancelled,7945.9
+ORD-000452,2025-10-31,CUST-9055,Joshua Garcia,PROD-428,Keyboard,6,1940.59,North,Sean Curtis,Pending,11643.54
+ORD-000055,2024-07-06,CUST-4185,Victor Baker,PROD-835,Webcam,8,805.31,South,Jeffrey Chandler,Completed,6442.48
+ORD-000024,2025-05-21,CUST-2588,Jessica Holmes,PROD-774,Webcam,6,852.92,West,Danny Morgan,Completed,5117.52
+ORD-000114,2025-02-16,CUST-5708,Brandon King,PROD-332,Desktop,7,1956.89,North,Raymond Hancock,Cancelled,13698.23
+ORD-000110,2024-08-23,CUST-3492,Allison Perez,PROD-607,Laptop,3,1009.56,Central,Shannon Matthews,Shipped,3028.68
+ORD-000507,2024-03-21,CUST-2275,Matthew Johnson,PROD-629,Mouse,7,1945.62,South,Dawn Nichols,Cancelled,13619.34
+ORD-000967,2025-02-18,CUST-1894,Mark Haynes,PROD-532,Headphones,4,1953.26,South,Melinda Nichols,Completed,7813.04
+ORD-000950,2025-04-15,CUST-3793,Unknown Customer,PROD-665,Keyboard,1,1347.63,Central,Lori Black,Pending,1347.63
+ORD-000004,2025-07-28,CUST-6574,Melissa Peterson,PROD-384,Monitor,4,1914.85,East,Unassigned,Completed,7659.4
+ORD-000276,2024-01-14,CUST-9584,Carrie Khan,PROD-134,Desktop,1,1531.03,West,Thomas Osborn,Pending,1531.03
+ORD-000657,2025-10-05,CUST-2999,Dustin Nichols,PROD-811,Mouse,6,1058.83,Central,Katherine Campos,Pending,6352.98
+ORD-000785,2025-08-19,CUST-8300,Michael Thompson,PROD-995,Router,2,439.23,West,Nancy Joseph,Cancelled,878.46
+ORD-000760,2025-11-27,CUST-2486,Andrew Taylor,PROD-116,Printer,5,331.99,West,Joe Grimes,Completed,1659.95
+ORD-000797,2025-09-02,CUST-2678,Jesus Mccormick,PROD-323,Monitor,9,450.02,South,Jessica White,Completed,4050.18
+ORD-000734,2025-01-24,CUST-4907,Jesus Rich,PROD-600,Webcam,2,1587.55,East,Danielle Medina,Cancelled,3175.1
+ORD-000395,2024-08-02,CUST-1813,Rachel Leon,PROD-502,Cable,9,1681.31,South,James Allen,Completed,15131.79
+ORD-000487,2025-01-17,CUST-2036,Dr. Sara Hoffman DDS,PROD-874,Cable,1,1404.76,North,Michael Olson,Shipped,1404.76
+ORD-000615,2024-04-07,CUST-4212,Kyle Davis,PROD-674,Cable,9,500.03,North,Jacob Lynch,Shipped,4500.27
+ORD-000878,2024-07-31,CUST-2574,Michael Huynh,PROD-952,Headphones,9,407.74,West,Jason Rojas,Cancelled,3669.66
+ORD-000175,2025-04-01,CUST-8218,Donald Fischer,PROD-572,Mouse,7,1010.78,West,Jeffrey Campbell,Pending,7075.46
+ORD-000918,2025-01-08,CUST-5661,Lisa Wagner,PROD-782,Cable,1,1431.56,Central,Robert Hines,Pending,1431.56
+ORD-000059,2025-11-15,CUST-9540,Eric Ortiz,PROD-596,Keyboard,5,885.35,East,Edward Martinez,Pending,4426.75
+ORD-000266,2025-10-20,CUST-8758,Maria Steele,PROD-346,Keyboard,5,1716.51,South,Cheryl Wright,Cancelled,8582.55
+ORD-000064,2024-06-08,CUST-5471,Brittany Williams,PROD-546,Printer,1,783.83,West,Miss Patricia Gibson,Pending,783.83
+ORD-000790,2025-10-28,CUST-1040,Kelly Gentry,PROD-257,Mouse,5,1912.49,West,Tony Graham,Completed,9562.45
+ORD-000262,2025-06-29,CUST-5739,Sarah Hernandez,PROD-339,Cable,6,1159.17,East,Amanda Vaughan,Pending,6955.02
+ORD-000101,2024-04-10,CUST-4073,Tiffany Miller,PROD-630,Headphones,10,1515.32,West,Justin Butler,Completed,15153.2
+ORD-000901,2024-07-27,CUST-6575,John Watts,PROD-903,Headphones,1,1542.49,Central,Bryan Ramirez,Shipped,1542.49
+ORD-000300,2024-01-12,CUST-8563,Michael Brennan,PROD-825,Keyboard,8,1597.39,North,Andrew Gonzales,Cancelled,12779.12
+ORD-000616,2025-07-01,CUST-6298,William Mendez,PROD-801,Cable,2,233.93,West,Michelle Harper,Cancelled,467.86
+ORD-000179,2024-09-17,CUST-1436,Scott Williams,PROD-524,Laptop,7,1008.99,South,Thomas Atkins,Cancelled,7062.93
+ORD-000934,2025-01-12,CUST-2468,Greg Heath,PROD-257,Mouse,7,1360.43,North,Tiffany Johnson,Shipped,9523.01
+ORD-000779,2025-04-30,CUST-9948,Julie Hall,PROD-619,Headphones,5,953.08,East,Scott Jensen,Pending,4765.4
+ORD-000140,2024-01-11,CUST-4743,Morgan Davis,PROD-523,Headphones,8,803.47,North,Paul Thompson,Shipped,6427.76
+ORD-000804,2024-09-16,CUST-4138,Rebecca Roberts,PROD-388,Monitor,9,18.61,North,Thomas Curry,Pending,167.49
+ORD-000169,2024-03-15,CUST-7421,Laura Aguirre,PROD-232,Cable,2,626.07,West,Vanessa Cardenas,Shipped,1252.14
+ORD-000067,2024-12-11,CUST-8705,David Charles,PROD-119,Router,1,1999.82,East,Robert Contreras,Pending,1999.82
+ORD-000257,2024-08-31,CUST-9802,Kelly Hernandez,PROD-502,Router,3,1458.44,South,Brenda Velazquez,Completed,4375.32
+ORD-000068,2025-02-23,CUST-1659,Tiffany Vance,PROD-872,Laptop,4,406.73,North,Michelle Wagner,Pending,1626.92
+ORD-000515,2025-11-18,CUST-3794,David Hinton,PROD-324,Webcam,10,294.0,Central,John Garcia,Pending,2940.0
+ORD-000013,2024-07-09,CUST-7304,Patrick Ryan,PROD-490,Cable,8,1062.94,Central,Jessica Silva,Completed,8503.52
+ORD-000532,2024-12-03,CUST-1590,Randall Greene,PROD-468,Keyboard,1,1951.54,North,Heidi Chavez,Shipped,1951.54
+ORD-000320,2025-04-09,CUST-2354,Taylor Durham,PROD-678,Laptop,4,591.26,East,Alexis Patel,Pending,2365.04
+ORD-000985,2025-06-02,CUST-8622,James Henderson,PROD-624,Cable,6,857.94,West,Angel Hawkins,Cancelled,5147.64
+ORD-000867,2025-10-23,CUST-1894,John Schultz,PROD-335,Monitor,1,945.79,South,Andrea Barry,Cancelled,945.79
+ORD-000577,2024-02-07,CUST-8597,Craig Carpenter,PROD-813,Laptop,6,169.64,South,Heather Lambert,Completed,1017.84
+ORD-000335,2025-06-22,CUST-8009,Derrick James,PROD-307,Monitor,5,326.37,East,Brittany Price,Completed,1631.85
+ORD-000287,2025-02-15,CUST-6666,Nicole Pham,PROD-154,Desktop,7,471.97,North,Pamela Becker,Shipped,3303.79
+ORD-000912,2025-03-25,CUST-8310,Tracy Jackson,PROD-759,Keyboard,9,1252.48,Central,Patrick Wilson,Cancelled,11272.32
+ORD-000324,2025-02-27,CUST-2425,Michael Evans,PROD-549,Desktop,4,427.66,Central,Angela Frey,Shipped,1710.64
+ORD-000891,2025-08-03,CUST-5764,Alexander Ryan,PROD-137,Printer,7,977.34,Central,Michael Miller,Cancelled,6841.38
+ORD-000537,2025-11-08,CUST-9409,Matthew Blanchard,PROD-363,Router,10,507.78,West,Jonathan Moreno,Cancelled,5077.8
+ORD-000693,2024-10-20,CUST-2007,Andrew Mitchell,PROD-192,Keyboard,3,1775.65,North,Chad Zamora,Pending,5326.95
+ORD-000650,2024-03-06,CUST-9169,Timothy Kennedy,PROD-656,Laptop,10,1766.58,South,Randy Warren,Pending,17665.8
+ORD-000514,2025-09-25,CUST-1305,Kathleen Herring,PROD-999,Mouse,2,441.02,Central,Angela Cummings,Cancelled,882.04
+ORD-000586,2024-03-29,CUST-1983,Jordan Sanders,PROD-161,Headphones,3,1405.64,North,Mary Charles,Pending,4216.92
+ORD-000003,2024-05-19,CUST-9928,Meredith Barnes,PROD-529,Keyboard,8,1182.64,North,Donald Booth,Pending,9461.12
+ORD-000446,2025-03-18,CUST-2522,Jamie Gross,PROD-481,Headphones,3,236.53,West,Christopher Smith,Cancelled,709.59
+ORD-000238,2024-02-12,CUST-8793,Michael Cooper,PROD-588,Keyboard,5,649.12,North,Penny Bowman,Completed,3245.6
+ORD-000496,2025-10-19,CUST-3762,Lauren Oliver,PROD-104,Headphones,4,1573.46,West,Cory Wilson,Shipped,6293.84
+ORD-000328,2024-01-22,CUST-3078,Melinda Ramirez,PROD-818,Monitor,4,301.02,East,Mary White,Pending,1204.08
+ORD-000548,2024-05-23,CUST-2972,Amanda Cervantes,PROD-815,Router,8,638.15,North,Sean Stevenson,Completed,5105.2
+ORD-000859,2025-08-25,CUST-5289,Lisa Jackson,PROD-341,Cable,8,1815.58,East,Sarah Miller,Cancelled,14524.64
+ORD-000530,2025-02-21,CUST-9536,Samantha Conner,PROD-393,Cable,1,1891.97,South,Marcia Wu,Cancelled,1891.97
+ORD-000347,2025-06-19,CUST-7895,Robert Guerra,PROD-474,Router,3,1527.82,North,Ryan Pope,Completed,4583.46
+ORD-000584,2025-03-10,CUST-4982,Kevin Escobar,PROD-109,Laptop,10,1569.12,West,Kimberly Lutz,Pending,15691.2
+ORD-000594,2024-11-22,CUST-3126,Billy Schneider,PROD-282,Laptop,4,223.04,South,Cody Cox,Completed,892.16
+ORD-000588,2025-10-24,CUST-3207,Nancy Webb,PROD-356,Laptop,8,1416.19,Central,Daniel Freeman,Shipped,11329.52
+ORD-000309,2025-10-25,CUST-3623,Robert Matthews,PROD-438,Router,7,1917.34,South,Claire Clark,Cancelled,13421.38
+ORD-000620,2025-03-16,CUST-5713,Adrian Padilla,PROD-114,Headphones,2,617.18,West,Krista Barber,Completed,1234.36
+ORD-000994,2024-01-17,CUST-8372,William Hoffman,PROD-973,Router,1,755.65,Central,Brian Cortez,Pending,755.65
+ORD-000232,2025-01-01,CUST-4150,Chad Jones,PROD-352,Mouse,9,604.01,East,Micheal Osborn,Shipped,5436.09
+ORD-000630,2025-09-25,CUST-3502,Luke Moore,PROD-536,Mouse,10,665.28,Central,Thomas Lowe,Pending,6652.8
+ORD-000602,2023-12-29,CUST-9939,Scott Gordon,PROD-319,Webcam,9,1853.03,East,Chase Davis,Shipped,16677.27
+ORD-000663,2024-01-01,CUST-5614,Wayne Johnson,PROD-360,Desktop,5,607.57,Central,Diane Martinez,Shipped,3037.85
+ORD-000315,2025-06-28,CUST-6131,Christian Rivera,PROD-220,Keyboard,5,242.73,East,Roy Porter,Pending,1213.65
+ORD-000107,2024-03-15,CUST-9022,Maria Kerr,PROD-986,Monitor,8,1081.78,East,Andrea Martin,Shipped,8654.24
+ORD-000824,2024-07-04,CUST-7900,Deborah Alexander,PROD-373,Laptop,8,1180.1,East,Timothy Bishop Jr.,Cancelled,9440.8
+ORD-000056,2024-08-16,CUST-2746,Unknown Customer,PROD-897,Webcam,4,360.01,Central,Cheryl Williams,Cancelled,1440.04
+ORD-000121,2024-09-05,CUST-6881,Katie Hoover,PROD-688,Mouse,5,53.66,West,Edwin Matthews,Shipped,268.3
+ORD-000026,2024-01-10,CUST-9786,Andrea Young,PROD-559,Monitor,7,375.14,West,Cindy Anderson,Pending,2625.98
+ORD-000073,2024-11-07,CUST-8532,Randy Shah,PROD-824,Monitor,7,360.51,Central,Spencer Johnston,Shipped,2523.57
+ORD-000297,2025-07-26,CUST-6399,Edwin Nunez,PROD-550,Headphones,7,1632.8,Central,Kim Morrow,Pending,11429.6
+ORD-000329,2025-10-07,CUST-7434,Tyrone Matthews,PROD-601,Monitor,10,1268.48,West,Michelle Sanders,Cancelled,12684.8
+ORD-000248,2024-03-08,CUST-4590,John Adams,PROD-236,Printer,3,915.41,Central,Brent Roberts,Shipped,2746.23
+ORD-000337,2024-05-10,CUST-2494,Justin Hunt,PROD-820,Desktop,1,434.71,North,Brandon Spencer,Pending,434.71
+ORD-000352,2025-08-26,CUST-1207,Adam Green,PROD-824,Monitor,1,336.03,East,Kelly Carpenter,Shipped,336.03
+ORD-000362,2024-10-16,CUST-9083,Hannah Bruce,PROD-891,Keyboard,9,1523.36,South,Robin Mccarthy,Pending,13710.24
+ORD-000133,2024-06-14,CUST-4394,David Scott,PROD-700,Keyboard,4,663.83,South,Robert Santana,Completed,2655.32
+ORD-000961,2025-12-09,CUST-7735,Kathleen Davis,PROD-338,Cable,10,31.11,West,Patricia Edwards,Cancelled,311.1
+ORD-000421,2024-03-31,CUST-5895,Lauren Moore,PROD-292,Monitor,9,1533.29,North,John Russell,Cancelled,13799.61
+ORD-000382,2024-07-24,CUST-3907,Kenneth Knight,PROD-921,Headphones,1,53.61,Central,Mr. Michael Williams,Pending,53.61
+ORD-000695,2024-07-18,CUST-6187,Kayla Duncan,PROD-406,Cable,5,1837.82,West,Anna Stevens,Shipped,9189.1
+ORD-000540,2025-01-11,CUST-6785,Jennifer Lynch,PROD-628,Router,1,1404.63,East,Danielle Sanders,Pending,1404.63
+ORD-000450,2025-07-05,CUST-4669,Jillian Baker,PROD-785,Headphones,9,1050.98,Central,Barry Scott,Completed,9458.82
+ORD-000623,2024-09-06,CUST-1984,Regina Frye,PROD-390,Keyboard,10,549.85,West,Robin Andrews,Completed,5498.5
+ORD-000210,2025-09-22,CUST-1464,Michael West,PROD-183,Laptop,10,536.67,South,Bobby Scott,Cancelled,5366.7
+ORD-000555,2024-08-29,CUST-3676,Timothy Williams,PROD-161,Keyboard,5,958.31,North,Linda Ayala,Cancelled,4791.55
+ORD-000482,2024-02-25,CUST-2349,James Martin,PROD-198,Monitor,9,1071.08,North,Traci Vincent,Pending,9639.72
+ORD-000433,2025-08-31,CUST-9700,Alicia Reyes,PROD-295,Laptop,1,1257.11,South,Karen Harrington,Pending,1257.11
+ORD-000627,2025-09-23,CUST-1301,Dustin Ross,PROD-455,Headphones,6,1254.21,South,Gloria Spencer,Shipped,7525.26
+ORD-000061,2025-09-24,CUST-2052,Dustin Jordan,PROD-524,Webcam,6,1089.8,West,Mary Marshall,Completed,6538.8
+ORD-000622,2025-12-08,CUST-3315,Aaron Thompson,PROD-811,Laptop,7,1170.18,Central,Kristin Gordon,Completed,8191.26
+ORD-000756,2025-04-15,CUST-5573,Nancy Clark,PROD-114,Webcam,4,503.18,West,Jennifer Williams,Pending,2012.72
+ORD-000093,2025-08-23,CUST-6039,Edward Sullivan,PROD-709,Cable,5,883.92,West,Matthew Wood,Shipped,4419.6
+ORD-000902,2024-02-06,CUST-9444,Heidi Castillo,PROD-718,Desktop,1,1854.0,West,David Jennings,Cancelled,1854.0
+ORD-000463,2025-07-26,CUST-7302,Kristen Randall,PROD-528,Cable,4,554.46,East,Jennifer Nichols,Shipped,2217.84
+ORD-000667,2023-12-26,CUST-5904,Randy Wright,PROD-678,Headphones,9,1076.41,South,Jessica Rojas,Shipped,9687.69
+ORD-000977,2024-02-20,CUST-6209,Christopher Walter,PROD-713,Webcam,4,1842.82,Central,Stacey Walker,Pending,7371.28
+ORD-000478,2025-08-14,CUST-6437,Sherry Johnson,PROD-439,Headphones,5,444.71,Central,Ross Hood,Cancelled,2223.55
+ORD-000333,2025-08-08,CUST-5646,Mark Bowers,PROD-445,Router,10,269.88,West,Darren Tran,Shipped,2698.8
+ORD-000939,2024-07-24,CUST-5016,Alfred Williams,PROD-650,Webcam,9,908.97,North,Hannah Harmon,Cancelled,8180.73
+ORD-000701,2025-08-11,CUST-3224,Amy Warren,PROD-186,Monitor,7,1721.7,Central,Karl Murphy,Cancelled,12051.9
+ORD-000465,2024-01-12,CUST-9975,Stephanie Mcbride,PROD-981,Headphones,9,1268.84,South,Lisa Martinez,Pending,11419.56
+ORD-000356,2024-08-20,CUST-2685,Andrew Page,PROD-687,Desktop,4,1484.15,North,Greg Rodriguez,Completed,5936.6
+ORD-000363,2024-08-04,CUST-6488,Leslie Powers,PROD-101,Webcam,5,216.86,Central,David Wilson,Pending,1084.3
+ORD-000313,2024-12-12,CUST-9019,William Harrison,PROD-640,Headphones,10,783.39,West,Suzanne Wood,Completed,7833.9
+ORD-000319,2024-04-01,CUST-9281,Crystal Mann,PROD-768,Printer,7,1372.55,West,Jonathan Brooks,Cancelled,9607.85
+ORD-000892,2025-01-17,CUST-1994,John Morrison,PROD-640,Laptop,7,1157.04,Central,Amy Estrada,Completed,8099.28
+ORD-000381,2024-02-04,CUST-3876,Jennifer Donaldson,PROD-602,Laptop,2,121.77,Central,Kathleen Morris,Pending,243.54
+ORD-000183,2025-08-13,CUST-5772,Jordan Wilson,PROD-539,Laptop,10,712.1,Central,Susan Bailey,Cancelled,7121.0
+ORD-000717,2024-01-16,CUST-9690,Joseph Cook,PROD-991,Webcam,1,584.7,West,Christopher Reed,Cancelled,584.7
+ORD-000111,2024-01-02,CUST-8213,Miss Debra Williams PhD,PROD-202,Router,8,40.54,South,Matthew Moon,Cancelled,324.32
+ORD-000531,2025-02-25,CUST-4304,Michael Clements,PROD-970,Router,5,397.55,Central,Anthony Walker,Pending,1987.75
+ORD-000378,2025-04-21,CUST-4951,Jason Hayes,PROD-372,Router,1,1530.46,South,Sheryl Davis,Cancelled,1530.46
+ORD-000714,2023-12-23,CUST-7765,Matthew Alvarado,PROD-888,Webcam,4,1324.73,South,Heather Rodriguez,Pending,5298.92
+ORD-000873,2025-07-29,CUST-2737,Harold Adams,PROD-957,Headphones,3,67.46,West,Destiny Brown,Cancelled,202.38
+ORD-000940,2024-01-06,CUST-5739,Lori James,PROD-768,Monitor,1,129.75,West,William Jenkins,Shipped,129.75
+ORD-000732,2024-12-06,CUST-3893,Jessica Parsons,PROD-667,Laptop,7,1324.86,East,Samantha Cortez,Cancelled,9274.02
+ORD-000293,2025-02-09,CUST-4977,Taylor Jones DVM,PROD-685,Router,3,1373.78,South,Jason Mack,Pending,4121.34
+ORD-000437,2024-01-29,CUST-1612,Theresa Johnston,PROD-484,Mouse,9,1250.04,Central,Mrs. Taylor Frey,Completed,11250.36
+ORD-000836,2025-06-29,CUST-4868,Bruce Roman,PROD-515,Keyboard,2,308.42,North,Judy Gregory,Pending,616.84
+ORD-000308,2024-09-30,CUST-1370,Nathaniel Lee,PROD-969,Headphones,2,1357.51,South,Michael Morrison,Pending,2715.02
+ORD-000290,2024-11-24,CUST-2204,Daniel Aguilar,PROD-184,Mouse,3,766.2,South,Jordan Stokes,Cancelled,2298.6
+ORD-000969,2024-02-25,CUST-7859,Nicole Evans,PROD-436,Monitor,2,914.06,North,Caitlin Gonzales,Cancelled,1828.12
+ORD-000216,2024-10-12,CUST-7850,Mrs. Alexis Kramer,PROD-354,Monitor,6,1868.17,East,Nicholas Fuller,Pending,11209.02
+ORD-000631,2025-05-15,CUST-3270,Aaron Vincent DVM,PROD-694,Router,4,1726.55,East,Jacqueline Stewart,Pending,6906.2
+ORD-000281,2025-07-27,CUST-4700,Levi Fowler,PROD-407,Desktop,1,196.07,West,Jeffrey Murphy,Cancelled,196.07
+ORD-000674,2025-06-13,CUST-9456,Ashley Freeman,PROD-792,Monitor,4,1451.9,West,Justin Newman,Cancelled,5807.6
+ORD-000451,2024-03-09,CUST-5072,Amber Kim,PROD-593,Headphones,7,305.82,Central,Christopher Gutierrez,Completed,2140.74
+ORD-000299,2025-05-12,CUST-9044,Ralph Stephenson,PROD-689,Keyboard,6,758.35,West,Daniel Garcia,Shipped,4550.1
+ORD-000786,2025-09-26,CUST-5728,Mr. Joel Peters,PROD-267,Webcam,7,287.74,Central,Casey Blanchard,Completed,2014.18
+ORD-000138,2024-06-12,CUST-2768,Heather Fields,PROD-602,Printer,2,1799.54,East,Unassigned,Pending,3599.08
+ORD-000808,2025-11-22,CUST-8273,Brittany Griffin,PROD-331,Router,7,588.27,West,Debbie Haynes,Pending,4117.89
+ORD-000295,2025-11-28,CUST-2260,Jaime Vega,PROD-469,Mouse,4,1444.59,West,Kimberly Valdez,Pending,5778.36
+ORD-000600,2024-10-31,CUST-9268,Rebecca Hoover,PROD-445,Monitor,9,1996.88,West,Matthew Baker,Shipped,17971.92
+ORD-000582,2025-05-01,CUST-5895,Sarah Trevino,PROD-303,Headphones,1,1728.68,South,Joshua Baker,Completed,1728.68
+ORD-000166,2025-09-07,CUST-5059,Anthony Frye,PROD-824,Printer,8,1052.9,Central,Meagan Jenkins,Pending,8423.2
+ORD-000249,2024-10-10,CUST-9998,Jennifer Estes,PROD-582,Router,4,1526.1,Central,Robin Peck,Completed,6104.4
+ORD-000311,2025-07-24,CUST-8037,David Munoz,PROD-498,Laptop,4,419.51,North,Thomas Arnold,Completed,1678.04
+ORD-000686,2025-06-19,CUST-6758,Luis Rice,PROD-590,Printer,3,571.69,East,Sandra Miller,Pending,1715.07
+ORD-000844,2024-03-29,CUST-2850,Ryan Salazar,PROD-424,Router,7,954.96,South,Alexis Tucker,Shipped,6684.72
+ORD-000343,2025-09-10,CUST-3290,Marilyn Wheeler,PROD-353,Mouse,2,503.85,Central,Larry Dominguez,Shipped,1007.7
+ORD-000606,2025-08-05,CUST-5198,Kevin Figueroa,PROD-930,Mouse,2,1145.27,Central,Melissa Davis,Pending,2290.54
+ORD-000527,2025-01-05,CUST-2951,Angela Vasquez,PROD-865,Keyboard,8,1568.39,South,Wayne Williams,Completed,12547.12
+ORD-000066,2025-07-22,CUST-8449,Stacey Osborne,PROD-434,Headphones,7,563.73,West,Robert Dominguez,Shipped,3946.11
+ORD-000632,2025-11-13,CUST-3378,Dr. Sheila Henry,PROD-771,Cable,3,641.82,Central,Dr. Diana Walker,Completed,1925.46
+ORD-000255,2025-05-28,CUST-3948,Betty Davis,PROD-887,Monitor,7,755.18,West,William Grant,Cancelled,5286.26
+ORD-000719,2024-07-04,CUST-5466,Stefanie Briggs,PROD-443,Mouse,5,1606.61,East,Justin Ramirez,Cancelled,8033.05
+ORD-000771,2025-05-11,CUST-1351,Alison Blake,PROD-398,Keyboard,2,53.85,South,Christine Gonzalez,Shipped,107.7
+ORD-000222,2024-10-22,CUST-4261,Stephanie Hughes,PROD-716,Router,7,1005.16,North,Kathleen Jimenez,Completed,7036.12
+ORD-000430,2024-01-08,CUST-6134,Jeffery Gomez,PROD-749,Laptop,1,909.59,South,Denise Griffin,Pending,909.59
+ORD-000544,2024-05-03,CUST-6833,Melissa Morris,PROD-259,Desktop,2,1841.17,West,Harold Castillo,Completed,3682.34
+ORD-000441,2024-12-22,CUST-6864,Thomas Harris,PROD-820,Webcam,5,329.14,Central,Mitchell Sellers,Cancelled,1645.7
+ORD-000589,2024-02-03,CUST-9029,David Barnett,PROD-294,Cable,3,1091.8,East,Rebecca Hughes,Cancelled,3275.4
+ORD-000973,2024-12-03,CUST-3855,Pamela Davidson,PROD-447,Router,4,365.3,North,Jeremy Davidson,Pending,1461.2
+ORD-000250,2025-06-29,CUST-9653,Phillip Jimenez,PROD-820,Headphones,2,1835.32,North,Kathleen Parker,Completed,3670.64
+ORD-000579,2024-08-10,CUST-2998,Brittany Knight,PROD-886,Keyboard,7,1544.74,West,Tina Jackson,Pending,10813.18
+ORD-000410,2024-08-22,CUST-7126,Thomas Flores,PROD-940,Laptop,9,1585.07,North,Laura Wilson,Shipped,14265.63
+ORD-000072,2024-04-13,CUST-1672,Amy Russell,PROD-455,Router,7,1326.43,North,Jennifer Clark,Shipped,9285.01
+ORD-000095,2024-06-29,CUST-6280,Nathan Stewart,PROD-718,Mouse,1,191.74,Central,Tiffany Vaughn,Completed,191.74
+ORD-000034,2025-02-20,CUST-2638,Katelyn Lee,PROD-175,Router,4,1016.71,South,Anthony Fitzgerald,Shipped,4066.84
+ORD-000260,2024-08-11,CUST-2102,Molly Watts,PROD-203,Cable,1,898.42,North,John Coffey,Pending,898.42
+ORD-000205,2025-08-30,CUST-2208,Shelley Williams,PROD-228,Headphones,2,905.45,Central,Mr. Timothy Dawson,Shipped,1810.9
+ORD-000799,2025-01-06,CUST-5991,Cynthia Shaw,PROD-129,Desktop,4,266.14,South,Joshua Richardson,Pending,1064.56
+ORD-000621,2025-02-23,CUST-9814,Hannah Richmond,PROD-316,Keyboard,9,1051.3,East,Larry Lee,Cancelled,9461.7
+ORD-000366,2024-05-10,CUST-6161,Unknown Customer,PROD-920,Webcam,1,642.93,East,Adam Taylor,Pending,642.93
+ORD-000078,2024-05-06,CUST-4130,James Lewis,PROD-187,Keyboard,7,982.27,South,Philip Gray,Cancelled,6875.89
+ORD-000085,2024-08-07,CUST-8216,Lindsay Martinez,PROD-448,Monitor,1,512.43,West,Dr. Hannah Patterson,Completed,512.43
+ORD-000995,2024-04-09,CUST-1158,Brandon Oneill,PROD-611,Headphones,6,458.73,West,Christopher Hicks,Cancelled,2752.38
+ORD-000083,2024-04-22,CUST-5952,Ashley Johnson,PROD-114,Router,3,555.88,North,Michael Rubio,Shipped,1667.64
+ORD-000526,2025-02-22,CUST-8925,Lisa Smith,PROD-359,Mouse,10,695.27,West,Kathy Harrison,Pending,6952.7
+ORD-000440,2025-01-02,CUST-3247,Casey Johnson,PROD-528,Unknown Product,9,1440.34,North,Kyle Smith,Shipped,12963.06
+ORD-000568,2024-08-18,CUST-8891,Michael Nichols,PROD-652,Keyboard,2,889.3,East,Lisa Avila,Cancelled,1778.6
+ORD-000561,2024-08-22,CUST-6950,Robert Wilson,PROD-865,Cable,9,1931.4,West,Nathaniel Johnson,Pending,17382.6
+ORD-000543,2024-05-27,CUST-4847,Donna Reed,PROD-853,Keyboard,5,421.49,South,Vicki Santos,Pending,2107.45
+ORD-000332,2024-01-27,CUST-9756,David Jones,PROD-507,Keyboard,7,1651.45,West,Lisa Larson,Shipped,11560.15
+ORD-000006,2024-03-22,CUST-2139,Jamie Arnold,PROD-146,Keyboard,5,1970.59,South,Lisa Hensley,Completed,9852.95
+ORD-000480,2024-10-20,CUST-6258,Becky Johnson,PROD-490,Desktop,7,520.62,East,Kirk Thompson,Completed,3644.34
+ORD-000105,2025-06-04,CUST-3369,Doris Hall,PROD-492,Keyboard,10,1021.4,South,Michele Gibson,Completed,10214.0
+ORD-000098,2024-01-21,CUST-2713,Kristen Terry,PROD-978,Monitor,6,829.17,West,Sean Henry,Shipped,4975.02
+ORD-000833,2025-04-19,CUST-9728,Katelyn Mcclure,PROD-928,Cable,7,1869.93,North,Collin Johnson,Pending,13089.51
+ORD-000788,2024-02-02,CUST-8571,Robert Clay,PROD-827,Cable,3,406.52,West,Makayla Smith,Shipped,1219.56
+ORD-000425,2024-04-30,CUST-8713,Jared Chavez,PROD-231,Mouse,9,1528.21,South,Danielle Murray,Shipped,13753.89
+ORD-000935,2024-11-15,CUST-1958,Barbara Cole,PROD-405,Webcam,2,646.88,West,Jessica Johnson,Shipped,1293.76
+ORD-000282,2024-10-23,CUST-1919,Cathy Taylor,PROD-752,Laptop,3,174.55,West,David Green,Shipped,523.65
+ORD-000267,2025-02-22,CUST-7761,Todd Hendrix,PROD-526,Router,9,276.84,South,Michele Vaughn,Shipped,2491.56
+ORD-000535,2024-07-01,CUST-5530,Chelsea Conrad,PROD-331,Cable,4,914.97,West,Jim Harrington,Completed,3659.88
+ORD-000454,2024-03-07,CUST-1587,Christopher Bennett,PROD-670,Router,1,1653.56,Central,Kimberly Villanueva,Shipped,1653.56
+ORD-000360,2025-06-15,CUST-9450,Amy Garcia,PROD-147,Webcam,2,1755.21,East,Chelsea Nguyen,Shipped,3510.42
+ORD-000491,2024-01-13,CUST-6633,Wendy Cabrera,PROD-316,Webcam,9,293.49,South,Micheal Parks,Pending,2641.41
+ORD-000992,2024-04-12,CUST-4438,Tammy Fields,PROD-585,Keyboard,9,1178.14,Central,Colin Brown,Cancelled,10603.26
+ORD-000817,2024-09-04,CUST-9887,Wendy Edwards,PROD-451,Router,9,45.16,North,Adam Jones,Cancelled,406.44
+ORD-000119,2024-04-14,CUST-3588,Dr. Jordan Hill PhD,PROD-175,Printer,6,1975.43,East,Mrs. Kristen Reyes,Cancelled,11852.58
+ORD-000635,2023-12-26,CUST-4783,Jamie Garcia,PROD-710,Keyboard,4,1377.88,East,Scott Lopez,Completed,5511.52
+ORD-000251,2024-01-04,CUST-9281,James Bryant,PROD-307,Cable,1,308.21,Unknown,Kevin Williams,Cancelled,308.21
+ORD-000406,2025-06-22,CUST-9775,Lori Crawford,PROD-452,Unknown Product,5,772.26,West,Amy Villarreal,Cancelled,3861.3
+ORD-000718,2024-09-15,CUST-9687,Eric Ferrell,PROD-799,Laptop,2,1836.25,East,Desiree Brown,Cancelled,3672.5
+ORD-000705,2024-03-30,CUST-2854,Mr. James Duncan,PROD-694,Printer,2,292.75,Central,Yolanda Warren,Shipped,585.5
+ORD-000010,2024-12-10,CUST-2084,William Bowman,PROD-316,Cable,6,433.13,West,Melinda Cameron,Cancelled,2598.78
+ORD-000860,2025-10-12,CUST-7283,Shannon Robinson,PROD-825,Webcam,10,519.89,North,Joel Smith,Completed,5198.9
+ORD-000197,2024-08-28,CUST-7095,Meagan Calderon,PROD-554,Desktop,10,284.01,East,Melissa Fox,Cancelled,2840.1
+ORD-000653,2025-10-15,CUST-1902,Sharon Mcdonald,PROD-768,Headphones,1,299.3,North,Taylor Dunn,Shipped,299.3
+ORD-000082,2025-06-12,CUST-9595,Jacob Obrien,PROD-711,Mouse,2,1666.93,East,Michelle Strickland,Pending,3333.86
+ORD-000448,2025-09-05,CUST-8908,Connie Cunningham,PROD-921,Cable,8,370.71,West,Brenda Mcgee,Shipped,2965.68
+ORD-000534,2025-01-25,CUST-2124,Brian Prince,PROD-192,Router,5,1455.02,Central,Rodney Newton MD,Shipped,7275.1
+ORD-000669,2024-08-15,CUST-3719,Caitlin Chandler,PROD-684,Cable,7,382.88,North,Krista Martinez,Shipped,2680.16
+ORD-000240,2024-08-09,CUST-7504,Frank Fletcher,PROD-906,Printer,1,1873.85,East,Todd Jacobson,Completed,1873.85
+ORD-000412,2024-07-23,CUST-5087,Emily Miller,PROD-133,Printer,1,1836.88,South,Jacob Carter,Shipped,1836.88
+ORD-000212,2024-03-20,CUST-7653,Jason Bauer,PROD-404,Printer,2,1380.34,South,Brian Stein,Cancelled,2760.68
+ORD-000774,2025-06-16,CUST-5720,Laura Jackson,PROD-888,Laptop,3,712.71,West,Steven Fernandez,Pending,2138.13
+ORD-000546,2024-11-09,CUST-9374,Kelly Johnson,PROD-386,Webcam,4,1502.84,South,Michael Gonzalez,Completed,6011.36
+ORD-000520,2024-03-13,CUST-8899,Nicholas Jarvis,PROD-908,Webcam,6,1182.21,Central,Ashley Pruitt,Completed,7093.26
+ORD-000228,2024-03-24,CUST-4968,Richard Diaz,PROD-132,Cable,2,389.66,West,Keith Jacobs,Shipped,779.32
+ORD-000923,2024-07-27,CUST-8461,Amanda Murphy,PROD-584,Laptop,3,1888.7,East,Drew Burke,Completed,5666.1
+ORD-000890,2024-11-27,CUST-7418,Gabriel Franklin,PROD-152,Headphones,1,214.3,West,Joseph Harrington,Cancelled,214.3
+ORD-000178,2025-07-19,CUST-9410,Carl Patel,PROD-250,Webcam,2,1893.36,South,Justin Barnett,Cancelled,3786.72
+ORD-000466,2025-07-27,CUST-5760,Travis Jackson,PROD-803,Headphones,3,1962.86,South,Corey Williams,Shipped,5888.58
+ORD-000431,2024-04-10,CUST-3595,Manuel Sanchez,PROD-601,Desktop,3,1232.81,West,Jason Pierce,Cancelled,3698.43
+ORD-000533,2024-03-01,CUST-6785,Courtney Peterson,PROD-785,Webcam,7,1176.3,Central,Tracey Carter,Completed,8234.1
+ORD-000696,2024-04-16,CUST-1133,Jacob Perkins,PROD-726,Router,7,1696.8,East,Robert Davis,Completed,11877.6
+ORD-000479,2024-06-27,CUST-1144,Anthony Ward,PROD-217,Headphones,8,488.29,Central,Jacob Marshall,Pending,3906.32
+ORD-000689,2025-03-08,CUST-7288,Jimmy Ortega,PROD-167,Headphones,4,1629.69,Central,Carol White,Cancelled,6518.76
+ORD-000008,2025-10-20,CUST-2169,Donald Reid,PROD-723,Monitor,9,1460.96,South,Jacob Clark,Cancelled,13148.64
+ORD-000156,2024-04-30,CUST-3815,Sean Anderson,PROD-920,Cable,8,1665.73,East,Richard Chapman,Completed,13325.84
+ORD-000358,2024-12-09,CUST-1579,Jared Lopez,PROD-666,Webcam,4,650.39,West,Jessica Johnson,Shipped,2601.56
+ORD-000585,2024-12-17,CUST-2466,Brittany Long,PROD-354,Monitor,8,191.89,Central,Leah Vincent,Shipped,1535.12
+ORD-000224,2024-05-05,CUST-9311,Erica Miller,PROD-948,Router,9,984.79,Central,Elizabeth Morrison,Shipped,8863.11
+ORD-000330,2024-02-14,CUST-2525,Justin Knight,PROD-512,Router,5,1392.46,East,Megan Fernandez,Cancelled,6962.3
+ORD-000634,2025-10-15,CUST-5485,Carrie Bray,PROD-255,Keyboard,2,271.78,North,Julia Norris,Shipped,543.56
+ORD-000823,2024-08-24,CUST-6531,Richard Ramirez,PROD-273,Laptop,9,658.97,West,James Ferrell,Cancelled,5930.73
+ORD-000869,2024-05-25,CUST-2843,Angela Gilmore,PROD-966,Monitor,2,705.71,South,Amy Dougherty,Shipped,1411.42
+ORD-000612,2025-03-09,CUST-5747,Michael Fitzgerald,PROD-905,Webcam,3,273.06,North,Mary Adkins,Cancelled,819.18
+ORD-000253,2025-11-01,CUST-7487,Jacob Powell,PROD-360,Laptop,4,1160.84,North,Anthony Hoffman,Cancelled,4643.36
+ORD-000747,2025-09-14,CUST-2567,Amber Hernandez,PROD-733,Headphones,9,1020.01,West,Amanda Nash,Pending,9180.09
+ORD-000761,2025-11-11,CUST-8598,Richard Gutierrez,PROD-890,Monitor,7,378.04,East,Sandy Evans,Cancelled,2646.28
+ORD-000810,2025-09-27,CUST-9563,Wyatt Townsend II,PROD-774,Desktop,2,295.3,West,Mark Clark,Completed,590.6
+ORD-000495,2024-11-07,CUST-6008,Erin Green,PROD-810,Cable,3,1135.45,East,Samuel Ruiz,Shipped,3406.35
+ORD-000573,2025-02-18,CUST-9464,Brenda Williams,PROD-882,Cable,5,576.51,Central,Jennifer Kelley,Shipped,2882.55
+ORD-000629,2025-11-22,CUST-7436,Omar Young,PROD-772,Monitor,2,1462.48,Central,Derek Perez,Pending,2924.96
+ORD-000763,2025-08-26,CUST-5420,Wayne Ramirez,PROD-814,Cable,9,1154.71,South,William Sims,Completed,10392.39
+ORD-000959,2024-10-28,CUST-2065,Megan Blackwell,PROD-901,Monitor,1,1839.04,West,Ryan Cameron,Completed,1839.04
+ORD-000164,2024-12-03,CUST-9307,Nicholas Edwards,PROD-493,Printer,10,1113.09,North,David Mckay,Cancelled,11130.9
+ORD-000229,2025-05-27,CUST-7765,Jacob Wallace,PROD-807,Keyboard,7,1008.62,Central,Chad Richardson,Cancelled,7060.34
+ORD-000524,2025-02-27,CUST-5155,Tyler Marks,PROD-367,Router,7,1133.69,Central,Melissa Montgomery,Shipped,7935.83
+ORD-000787,2024-02-09,CUST-7156,Melissa Carlson,PROD-190,Laptop,7,1281.22,East,Erin Newman,Cancelled,8968.54
+ORD-000213,2025-03-24,CUST-8609,Lynn Andrews,PROD-308,Headphones,10,295.9,East,Doris Smith,Shipped,2959.0
+ORD-000826,2024-07-05,CUST-6563,Benjamin Duncan,PROD-270,Cable,5,733.04,West,Jeremy Mosley,Pending,3665.2
+ORD-000080,2024-09-13,CUST-7046,Barry Bernard,PROD-584,Router,9,694.08,Central,Andre Wright,Shipped,6246.72
+ORD-000149,2025-06-09,CUST-6105,Jennifer Newton,PROD-838,Headphones,10,1196.49,North,Jason Garcia,Pending,11964.9
+ORD-000303,2025-05-12,CUST-6890,Jennifer Hill,PROD-818,Router,10,1279.98,North,Leslie Moss,Completed,12799.8
+ORD-000449,2024-06-18,CUST-3140,Francisco Fields,PROD-594,Printer,1,1776.31,West,Samantha Santiago,Completed,1776.31
+ORD-000502,2025-11-08,CUST-3717,Roy Lee,PROD-875,Router,3,897.98,South,Lori Wright,Pending,2693.94
+ORD-000549,2025-10-18,CUST-7216,Matthew Price,PROD-694,Desktop,6,729.59,East,Rebecca Horton,Pending,4377.54
+ORD-000842,2024-08-22,CUST-7388,Rebecca Duran,PROD-925,Keyboard,7,443.84,North,Gabriela Martinez,Pending,3106.88
+ORD-000044,2025-06-02,CUST-6442,Deborah Freeman,PROD-901,Webcam,4,540.94,North,Sarah Davis,Cancelled,2163.76
+ORD-000494,2024-05-07,CUST-2639,Stephanie Pena,PROD-391,Cable,2,1801.24,East,Daniel Savage,Cancelled,3602.48
+ORD-000595,2025-06-26,CUST-1804,Mary Perry,PROD-475,Keyboard,10,1438.51,North,Brian Leonard,Pending,14385.1
+ORD-000312,2025-08-10,CUST-9796,John Wong,PROD-291,Headphones,6,402.18,North,Ian Andrade,Shipped,2413.08
+ORD-000508,2024-01-23,CUST-6653,Amber Rodriguez,PROD-598,Printer,10,23.13,South,Amber Wilson,Cancelled,231.3
+ORD-000656,2024-02-24,CUST-7208,Jacob Green,PROD-939,Desktop,7,1688.19,North,Aaron Ochoa,Shipped,11817.33
+ORD-000517,2025-10-08,CUST-7315,Amber Christian,PROD-235,Desktop,1,412.67,Central,Carolyn Howard,Cancelled,412.67
+ORD-000850,2024-05-26,CUST-2644,Cory Hogan,PROD-944,Monitor,5,1017.61,East,Tracy Wells,Cancelled,5088.05
+ORD-000812,2024-12-20,CUST-5472,Paul Goodwin,PROD-874,Webcam,6,956.89,Central,Jamie Thornton,Cancelled,5741.34
+ORD-000001,2025-04-26,CUST-2824,Patrick Sanchez,PROD-125,Mouse,4,454.19,North,Brian Yang,Completed,1816.76
+ORD-000783,2025-08-23,CUST-4185,Joel Garza,PROD-602,Headphones,10,1214.1,North,David Moore,Shipped,12141.0
+ORD-000383,2024-03-03,CUST-9622,Sara Smith,PROD-981,Headphones,2,753.45,West,Brooke Bryant,Completed,1506.9
+ORD-000317,2025-07-08,CUST-3838,Caroline Cortez,PROD-668,Monitor,8,584.78,South,Thomas Weaver DDS,Shipped,4678.24
+ORD-000762,2025-07-02,CUST-1022,Kristen Smith,PROD-981,Desktop,7,1787.93,East,Evelyn Hendricks,Completed,12515.51
+ORD-000592,2025-03-17,CUST-2037,Sara Black,PROD-774,Router,7,387.84,West,Terry Black,Pending,2714.88
+ORD-000409,2024-05-04,CUST-7828,Shannon Tran,PROD-719,Desktop,4,889.02,West,Natalie Barnes,Cancelled,3556.08
+ORD-000942,2024-08-09,CUST-9750,Christopher Ryan,PROD-676,Desktop,5,188.53,North,Matthew Henderson,Pending,942.65
+ORD-000490,2024-08-21,CUST-3360,Mikayla Rios,PROD-405,Headphones,1,1111.51,Unknown,Deanna Barnes MD,Pending,1111.51
+ORD-000751,2025-09-14,CUST-6336,Jeffery Pierce,PROD-335,Desktop,6,463.29,South,Chad Neal,Cancelled,2779.74
+ORD-000173,2024-12-03,CUST-3712,Jacob Griffith,PROD-838,Printer,1,827.61,South,Latoya Miller,Cancelled,827.61
+ORD-000697,2024-10-22,CUST-9992,Claudia Jones,PROD-154,Laptop,9,1643.3,East,John Freeman,Completed,14789.7
+ORD-000500,2024-04-25,CUST-4485,Brooke Glover,PROD-137,Router,5,1091.5,Central,Beverly Hamilton,Cancelled,5457.5
+ORD-000597,2024-04-20,CUST-1955,Unknown Customer,PROD-943,Cable,1,1062.75,North,Christopher Nielsen,Shipped,1062.75
+ORD-000972,2024-04-19,CUST-6896,Katie Bell,PROD-144,Laptop,4,403.67,South,Robin Rojas,Pending,1614.68
+ORD-000091,2024-09-06,CUST-8438,Kyle Beard,PROD-172,Keyboard,5,1577.78,Central,Kellie Lee,Pending,7888.9
+ORD-000182,2024-06-22,CUST-2029,James Miller,PROD-213,Printer,10,1076.75,Central,Nichole Walker,Pending,10767.5
+ORD-000364,2024-10-01,CUST-1981,Kayla Barnes,PROD-245,Mouse,2,97.36,South,James Lopez,Cancelled,194.72
+ORD-000275,2025-05-01,CUST-6530,Randy Pearson,PROD-363,Printer,1,927.05,East,Parker Jefferson,Pending,927.05
+ORD-000753,2025-01-30,CUST-6875,Mrs. Melissa Peck,PROD-376,Keyboard,6,263.15,Central,Mrs. Lisa Stewart,Completed,1578.9
+ORD-000963,2024-05-01,CUST-9337,Donald Ortiz,PROD-362,Headphones,7,967.98,Central,Amy Ferguson,Cancelled,6775.86
+ORD-000070,2025-09-29,CUST-3749,Pamela Boyd,PROD-720,Cable,2,1557.81,South,Unassigned,Shipped,3115.62
+ORD-000292,2024-10-19,CUST-6315,Aaron Robinson,PROD-984,Webcam,1,590.78,West,Jeff Graves,Completed,590.78
+ORD-000132,2024-04-27,CUST-4109,Leon Reyes,PROD-225,Printer,2,1328.91,Central,Kathleen Aguilar,Completed,2657.82
+ORD-000301,2025-02-08,CUST-3280,Scott Brown,PROD-748,Mouse,4,512.84,South,Donna Cabrera,Cancelled,2051.36
+ORD-000713,2024-01-19,CUST-9640,Antonio Gonzalez,PROD-982,Laptop,6,1968.3,South,Denise Marshall,Pending,11809.8
+ORD-000327,2025-11-11,CUST-9428,Amanda Lewis,PROD-795,Desktop,3,1925.92,West,Stacy Alvarez,Completed,5777.76
+ORD-000145,2025-07-20,CUST-7022,Lauren Carson,PROD-217,Mouse,10,460.06,West,Ashley Hall,Completed,4600.6
+ORD-000964,2025-06-12,CUST-3255,Emily Coleman,PROD-916,Laptop,1,264.08,Central,Tracey Suarez,Cancelled,264.08
+ORD-000136,2024-08-02,CUST-6931,Elizabeth Spence DDS,PROD-625,Cable,2,909.49,South,Keith Jennings,Completed,1818.98
+ORD-000997,2024-06-25,CUST-6410,Megan Clay,PROD-681,Cable,10,1152.02,West,Michael Becker,Cancelled,11520.2
+ORD-000723,2024-04-02,CUST-2965,Michael Mills,PROD-188,Cable,3,758.16,Central,Zachary Daugherty,Pending,2274.48
+ORD-000165,2025-06-02,CUST-4084,Andrea Decker,PROD-429,Cable,8,1007.72,North,Brent Rodgers,Cancelled,8061.76
+ORD-000029,2024-03-02,CUST-1035,Nicholas Mcbride,PROD-499,Mouse,8,577.65,Central,Corey Herrera,Cancelled,4621.2
+ORD-000680,2025-06-29,CUST-6101,Walter Fuentes,PROD-727,Headphones,9,892.86,South,Michael Cannon,Completed,8035.74
+ORD-000194,2024-09-01,CUST-7981,Brandon Gregory,PROD-270,Printer,6,899.79,East,Nathaniel Douglas,Cancelled,5398.74
+ORD-000903,2025-06-08,CUST-2817,Jacqueline Quinn,PROD-208,Cable,10,1566.49,North,David Perkins,Completed,15664.9
+ORD-000814,2024-08-18,CUST-3205,Melanie Williams,PROD-130,Desktop,1,1662.32,West,Marcia Blanchard,Completed,1662.32
+ORD-000434,2024-09-09,CUST-6641,Kathryn Price,PROD-419,Monitor,2,773.27,Central,Francis Robinson,Shipped,1546.54
+ORD-000988,2024-03-28,CUST-4731,Kristin Carpenter,PROD-200,Desktop,2,726.87,Central,Jonathan Conrad,Pending,1453.74
+ORD-000170,2025-04-06,CUST-9624,Kristin Lynch,PROD-195,Webcam,9,730.04,East,Melissa Johnson,Shipped,6570.36
+ORD-000542,2024-08-05,CUST-4580,Kimberly Edwards,PROD-687,Mouse,3,1894.77,South,Kristen Robinson,Cancelled,5684.31
+ORD-000141,2024-03-28,CUST-5176,Sherri Diaz,PROD-483,Monitor,8,143.6,North,Denise Martin,Completed,1148.8
+ORD-000174,2024-01-26,CUST-8355,Paul Williams,PROD-339,Router,4,625.84,West,Jeremy Coleman,Pending,2503.36
+ORD-000007,2025-03-09,CUST-8428,Benjamin Stanley,PROD-750,Headphones,3,746.66,South,Victoria Wyatt,Shipped,2239.98
+ORD-000821,2025-02-28,CUST-6779,Cathy Rodriguez,PROD-884,Mouse,6,132.23,Central,Edward Guerrero,Completed,793.38
+ORD-000536,2025-06-25,CUST-7670,Peter Williams,PROD-618,Desktop,9,154.05,East,Megan Martinez,Shipped,1386.45
+ORD-000856,2024-04-07,CUST-8433,Leon Thompson,PROD-947,Printer,2,456.72,South,Jimmy Lee,Pending,913.44
+ORD-000074,2024-12-21,CUST-9817,Guy Molina,PROD-893,Printer,8,876.79,Central,Tiffany Barnes,Shipped,7014.32
+ORD-000738,2025-03-15,CUST-1818,Melissa Taylor,PROD-414,Desktop,8,1226.34,Central,Jerry White,Completed,9810.72
+ORD-000528,2024-06-06,CUST-7562,Jamie Montoya,PROD-904,Headphones,9,1231.91,North,Jeremy Berry,Pending,11087.19
+ORD-000239,2024-05-06,CUST-4804,Betty Shaw,PROD-647,Laptop,3,841.59,South,Sandra Holmes,Completed,2524.77
+ORD-000146,2024-01-05,CUST-5381,Terri Murphy,PROD-129,Monitor,5,1408.37,East,Maria Reid,Shipped,7041.85
+ORD-000853,2025-08-18,CUST-8837,Jose Jones,PROD-994,Monitor,5,355.22,Central,Jeremy Riley,Shipped,1776.1
+ORD-000235,2024-06-08,CUST-5201,Curtis Taylor,PROD-865,Printer,4,412.12,Central,Allison Spencer,Shipped,1648.48
+ORD-000221,2024-09-19,CUST-2946,Amber Rios,PROD-231,Desktop,7,752.66,East,Robert Kim,Shipped,5268.62
+ORD-000215,2025-01-28,CUST-5382,Rachel Romero,PROD-560,Keyboard,3,202.66,East,Shane Williams,Cancelled,607.98
+ORD-000712,2025-02-15,CUST-3476,Dr. Charles Hale,PROD-774,Printer,6,1617.6,East,Kevin Alvarado,Pending,9705.6
+ORD-000503,2025-06-07,CUST-8921,Emily Garcia,PROD-467,Laptop,4,1525.33,South,Elizabeth Brown,Completed,6101.32
+ORD-000907,2025-06-01,CUST-5021,Denise Wolfe,PROD-255,Router,7,1576.56,South,Joseph Bell,Cancelled,11035.92
+ORD-000708,2024-09-13,CUST-5827,Wanda Ramos,PROD-396,Monitor,1,1393.15,Central,Andrew Meyers,Shipped,1393.15
+ORD-000423,2025-09-04,CUST-1578,Samantha Terry,PROD-697,Cable,4,692.9,South,Russell Murphy,Cancelled,2771.6
+ORD-000186,2025-07-29,CUST-6649,Melanie Macias,PROD-346,Desktop,10,1473.02,East,Victoria Morris,Pending,14730.2
+ORD-000042,2025-01-30,CUST-5088,Robert Evans,PROD-782,Desktop,6,1562.43,West,Teresa Taylor,Pending,9374.58
+ORD-000768,2025-10-25,CUST-9714,Patricia Thomas,PROD-794,Router,5,909.44,East,Samantha Hurley,Completed,4547.2
+ORD-000109,2024-10-24,CUST-7730,Kathryn Snyder,PROD-144,Headphones,8,1413.4,West,Andrew Reynolds,Cancelled,11307.2
+ORD-000636,2024-07-08,CUST-8808,John Austin,PROD-237,Router,10,942.84,East,Jonathan Clark,Pending,9428.4
+ORD-000057,2024-11-19,CUST-6198,Timothy Ryan,PROD-873,Printer,10,1631.86,Central,Natalie Lambert,Cancelled,16318.6
+ORD-000483,2025-05-02,CUST-4492,Daniel Pearson,PROD-985,Webcam,2,419.1,West,Sharon Coffey,Completed,838.2
+ORD-000754,2025-01-28,CUST-2820,Lisa Ho,PROD-972,Printer,8,842.27,East,Kathleen Daniel,Pending,6738.16
+ORD-000794,2024-10-08,CUST-5467,Daniel Thompson,PROD-469,Webcam,6,106.94,East,Justin Bridges,Completed,641.64
+ORD-000469,2025-11-28,CUST-2016,Rachel Dean,PROD-807,Mouse,4,1509.65,North,Jennifer Perry,Shipped,6038.6
+ORD-000927,2025-03-19,CUST-9270,Natalie Stafford,PROD-751,Printer,8,1337.77,South,Jack Gonzalez,Shipped,10702.16
+ORD-000025,2025-03-17,CUST-2612,Leah Smith,PROD-162,Webcam,6,1603.18,North,Amy Jones,Pending,9619.08
+ORD-000550,2025-06-07,CUST-4885,Tammy Hughes,PROD-375,Printer,10,692.76,South,Vanessa Edwards,Cancelled,6927.6
+ORD-000519,2024-12-05,CUST-8069,James Jefferson,PROD-634,Webcam,6,1750.9,Central,Mariah Robles,Cancelled,10505.4
+ORD-000474,2024-01-01,CUST-5329,Riley Collins,PROD-233,Monitor,10,1693.57,North,Shannon Cohen,Shipped,16935.7
+ORD-000668,2024-01-12,CUST-6793,Nicolas Davis,PROD-167,Monitor,5,1683.07,East,Christine Price,Cancelled,8415.35
+ORD-000163,2025-10-28,CUST-8404,Michelle Lewis,PROD-138,Laptop,6,1665.08,North,Darryl Morgan,Completed,9990.48
+ORD-000998,2024-10-18,CUST-7400,Timothy Rodriguez,PROD-165,Router,7,384.79,North,Allen Stevens,Shipped,2693.53
+ORD-000339,2025-11-15,CUST-7919,Wendy Sanchez,PROD-810,Monitor,8,150.95,West,Melissa Jackson,Completed,1207.6
+ORD-000052,2024-10-09,CUST-4443,Shannon Walker,PROD-540,Cable,10,1312.86,West,Julia Torres,Cancelled,13128.6
+ORD-000384,2024-11-13,CUST-6285,Michael Anderson,PROD-239,Monitor,7,1585.77,West,Caitlin Cantu,Shipped,11100.39
+ORD-000862,2024-04-10,CUST-3166,Stephanie Butler,PROD-672,Laptop,10,366.95,South,William Quinn,Cancelled,3669.5
+ORD-000990,2024-03-25,CUST-9898,Dr. Douglas Ward MD,PROD-367,Laptop,5,570.87,East,Deborah Gallegos,Cancelled,2854.35
+ORD-000683,2025-04-28,CUST-8629,Mary Fox,PROD-681,Monitor,2,1627.57,West,Dawn Diaz,Completed,3255.14
+ORD-000996,2024-07-15,CUST-9808,Mary Lewis,PROD-406,Headphones,10,56.25,North,Mrs. Pamela White DVM,Pending,562.5
+ORD-000265,2024-08-25,CUST-6222,Mrs. Jamie Frye DDS,PROD-813,Webcam,7,306.94,West,Kimberly Lowe,Pending,2148.58
+ORD-000709,2024-05-20,CUST-5267,Brittney Chandler,PROD-162,Printer,10,346.47,North,Patrick Sanchez,Shipped,3464.7
+ORD-000766,2024-08-08,CUST-4437,Eric Rodriguez,PROD-871,Keyboard,6,711.9,East,Paula Gentry,Cancelled,4271.4
+ORD-000737,2025-01-21,CUST-1312,Julie Lucas,PROD-582,Cable,1,492.94,South,Jonathan White,Completed,492.94
+ORD-000445,2024-08-19,CUST-6901,Wayne Steele,PROD-920,Unknown Product,7,1479.69,North,Rachel Walker,Completed,10357.83
+ORD-000396,2025-04-25,CUST-8005,Kelsey Levine,PROD-189,Mouse,10,965.85,North,Dr. Bonnie Valencia,Completed,9658.5
+ORD-000559,2025-07-23,CUST-7631,Karen Hoffman,PROD-969,Desktop,2,332.38,South,Marie Wilson,Shipped,664.76
+ORD-000177,2024-05-23,CUST-9452,Daniel Taylor,PROD-971,Desktop,5,176.91,South,Garrett Smith,Shipped,884.55
+ORD-000019,2025-04-26,CUST-2133,Christina Brooks,PROD-878,Router,3,265.5,West,Troy Nielsen,Pending,796.5
+ORD-000980,2024-04-27,CUST-7358,Autumn Higgins,PROD-869,Router,6,1002.19,West,Thomas Chavez,Pending,6013.14
+ORD-000539,2025-06-06,CUST-5224,Monica Anderson,PROD-169,Webcam,4,1357.06,South,Kyle Andrade,Shipped,5428.24
+ORD-000614,2025-04-06,CUST-3136,Michelle Martin,PROD-880,Monitor,8,1123.0,West,Abigail Davis,Cancelled,8984.0
+ORD-000591,2025-09-21,CUST-9289,Patrick Lane,PROD-488,Monitor,1,1243.27,East,Jamie Gray,Pending,1243.27
+ORD-000368,2024-11-25,CUST-6370,Bradley Johnson DDS,PROD-251,Desktop,4,1937.12,West,Donald Medina,Completed,7748.48
+ORD-000084,2024-10-20,CUST-3068,Christina Vargas,PROD-753,Printer,2,1746.71,Central,Dana Terry,Shipped,3493.42
+ORD-000062,2024-11-24,CUST-7883,Kayla Leon,PROD-498,Cable,1,1714.9,Central,Nancy Hopkins,Cancelled,1714.9
+ORD-000273,2025-06-26,CUST-7781,Michael Taylor,PROD-146,Cable,4,1485.09,North,Vanessa Moore,Shipped,5940.36
+ORD-000286,2024-06-05,CUST-4939,Casey Hernandez,PROD-680,Webcam,9,670.14,South,Lisa Perry,Completed,6031.26
+ORD-000361,2024-12-06,CUST-8483,Michael Burns,PROD-108,Headphones,4,590.27,East,Emily Price,Pending,2361.08
+ORD-000355,2024-09-08,CUST-9368,Daniel Webb,PROD-468,Laptop,8,1720.13,South,Jeffrey Horton,Shipped,13761.04
+ORD-000952,2025-02-02,CUST-7666,Sarah Meadows,PROD-380,Desktop,9,938.51,East,Molly Brown,Completed,8446.59
+ORD-000279,2025-01-03,CUST-2578,Brandi Gordon,PROD-636,Monitor,4,391.94,Central,Robert Rivera,Shipped,1567.76
+ORD-000665,2024-09-30,CUST-4178,Rick Rivera,PROD-438,Headphones,8,1833.16,North,Tiffany Brown,Pending,14665.28
+ORD-000619,2024-09-21,CUST-3555,Aaron Moore,PROD-875,Desktop,2,1481.77,South,Penny Gomez MD,Pending,2963.54
+ORD-000590,2025-11-28,CUST-3627,Anthony Hooper,PROD-170,Router,3,904.27,East,Michael Boyd,Shipped,2712.81
+ORD-000658,2024-08-05,CUST-1953,Jeffrey Carter,PROD-211,Cable,9,1974.51,West,Adam Brooks,Shipped,17770.59
+ORD-000727,2024-05-10,CUST-9056,Cody Farmer,PROD-305,Cable,7,365.1,West,Debra Bradley,Completed,2555.7
+ORD-000457,2025-06-29,CUST-5783,Kimberly Guerrero,PROD-660,Router,6,1407.17,North,Brendan Long,Pending,8443.02
+ORD-000394,2024-01-06,CUST-7705,Mary Turner,PROD-813,Router,9,537.88,East,Katrina Adkins,Shipped,4840.92
+ORD-000685,2024-12-14,CUST-7423,Amy Grant,PROD-287,Headphones,6,912.03,North,Jennifer Wood,Completed,5472.18
+ORD-000724,2024-04-07,CUST-4018,Krystal Moore,PROD-359,Mouse,8,1324.35,North,Joseph Ball,Cancelled,10594.8
+ORD-000376,2024-03-31,CUST-3946,Rachel Sellers,PROD-126,Headphones,10,445.85,East,Sharon Martinez DVM,Completed,4458.5
+ORD-000413,2025-08-17,CUST-8605,Marcus Marshall,PROD-617,Webcam,2,1365.54,South,Katherine Barton,Shipped,2731.08
+ORD-000075,2025-07-19,CUST-5022,Rebecca Hurst,PROD-950,Desktop,5,1764.45,South,Don Tucker MD,Cancelled,8822.25
+ORD-000948,2024-09-03,CUST-4629,Keith Schmidt,PROD-860,Laptop,5,1364.3,East,Gregory Jones,Pending,6821.5
+ORD-000605,2025-01-25,CUST-5521,Shaun Wolfe,PROD-666,Router,1,1145.63,Central,Todd Olson,Pending,1145.63
+ORD-000115,2025-09-17,CUST-5906,Mary Daniels MD,PROD-129,Laptop,6,1594.33,East,Isaiah Avila,Shipped,9565.98
+ORD-000418,2024-10-01,CUST-6004,Paul Carpenter,PROD-829,Mouse,7,1792.01,East,Mandy Foster,Cancelled,12544.07
+ORD-000090,2025-05-18,CUST-7693,Allen Rosales,PROD-561,Cable,8,589.61,South,Daniel Salinas,Shipped,4716.88
+ORD-000991,2025-12-05,CUST-1194,Erik Stafford,PROD-583,Router,3,1732.28,South,Zachary Gallagher,Pending,5196.84
+ORD-000933,2024-02-14,CUST-2491,Kelly Vasquez,PROD-217,Desktop,9,344.63,South,Edward Jimenez,Pending,3101.67
+ORD-000875,2025-11-14,CUST-3118,Marc Marsh,PROD-316,Laptop,5,653.11,North,Rhonda Everett,Completed,3265.55
+ORD-000661,2025-05-31,CUST-4171,Matthew Patel,PROD-101,Desktop,1,935.12,North,Cole Jones,Pending,935.12
+ORD-000012,2025-03-01,CUST-8019,Unknown Customer,PROD-697,Webcam,1,446.45,South,Thomas Ellis,Cancelled,446.45
+ORD-000397,2025-03-02,CUST-5781,Joshua Thompson,PROD-183,Printer,2,623.62,West,William Jones,Cancelled,1247.24
+ORD-000576,2025-03-01,CUST-2675,Sarah Randolph,PROD-388,Unknown Product,3,1433.24,North,Julia Dunn MD,Pending,4299.72
+ORD-000043,2024-03-15,CUST-4878,Natalie Moore,PROD-985,Monitor,3,1764.02,North,Daniel Cooper,Pending,5292.06
+ORD-000168,2024-09-15,CUST-3463,Jordan Moore,PROD-441,Desktop,10,1330.59,East,Dr. Gregory Hawkins,Shipped,13305.9
+ORD-000417,2024-04-05,CUST-1145,Anna Morse,PROD-585,Monitor,3,1206.27,North,Kelly Haynes,Pending,3618.81
+ORD-000968,2024-06-17,CUST-8794,Jasmine Browning,PROD-811,Printer,10,1387.9,Central,William Scott,Shipped,13879.0
+ORD-000427,2024-10-23,CUST-5817,Mark Newman,PROD-574,Desktop,8,116.82,Central,Deanna Hess,Completed,934.56
+ORD-000545,2025-03-04,CUST-9871,Michelle Craig,PROD-143,Printer,6,1245.13,West,Kimberly Rich,Shipped,7470.78
+ORD-000470,2024-04-10,CUST-2679,Lauren Hanna,PROD-730,Router,4,1487.4,Central,Brian Chan,Cancelled,5949.6
+ORD-000662,2024-04-01,CUST-7793,Mark Williamson,PROD-523,Laptop,6,705.8,South,Marcus Lopez,Completed,4234.8
+ORD-000258,2024-08-20,CUST-5888,William Stevenson,PROD-574,Router,7,1068.55,South,George Clayton,Pending,7479.85
+ORD-000336,2024-09-22,CUST-5102,Aaron Parker,PROD-184,Headphones,3,113.06,East,Derrick Anderson,Pending,339.18
+ORD-000016,2024-06-29,CUST-5889,Shannon Smith,PROD-961,Router,10,405.83,East,Melanie Herrera,Pending,4058.3
+ORD-000679,2025-01-12,CUST-6739,Cody Smith,PROD-662,Headphones,5,291.7,East,Patty Allen,Pending,1458.5
+ORD-000325,2025-05-04,CUST-8015,Anna Gray,PROD-269,Cable,3,1571.85,South,Amy Smith,Completed,4715.55
+ORD-000818,2024-10-31,CUST-2951,Brian Griffin,PROD-492,Printer,6,1707.22,West,Unassigned,Cancelled,10243.32
+ORD-000223,2025-12-03,CUST-6373,Debra Miller,PROD-727,Headphones,3,791.98,Central,Jeffrey Carney,Shipped,2375.94
+ORD-000100,2025-10-16,CUST-7622,Rodney Morales,PROD-985,Router,1,1318.74,Central,Mark Brown,Cancelled,1318.74
+ORD-000522,2025-05-31,CUST-1089,Monica Snow,PROD-826,Laptop,10,1049.86,Central,Mr. Stephen Alexander,Completed,10498.6
+ORD-000023,2025-04-01,CUST-3167,Daniel Ryan,PROD-840,Cable,10,950.62,West,Christina Collins,Cancelled,9506.2
+ORD-000357,2025-08-29,CUST-1201,William Sanchez,PROD-350,Laptop,8,734.31,South,Christopher Castro,Pending,5874.48
+ORD-000721,2025-10-24,CUST-1138,Crystal Allen,PROD-951,Desktop,1,828.39,Central,Wesley Browning,Completed,828.39
+ORD-000928,2024-05-20,CUST-1750,Wanda Martinez,PROD-786,Printer,5,1295.37,South,Molly Ramirez,Completed,6476.85
+ORD-000758,2024-08-12,CUST-9261,Joshua Wang,PROD-134,Webcam,9,794.7,North,Gary Foster,Cancelled,7152.3
+ORD-000341,2024-02-14,CUST-3181,Tony Le,PROD-756,Monitor,2,1065.71,North,Luis Ellis Jr.,Pending,2131.42
+ORD-000432,2024-02-02,CUST-8821,James Barnes,PROD-492,Laptop,1,1072.23,East,Rebecca Wright,Completed,1072.23
+ORD-000596,2024-12-23,CUST-2310,Christopher Whitaker,PROD-579,Laptop,6,1120.46,West,Andrew Berry,Shipped,6722.76
+ORD-000899,2025-09-16,CUST-6849,Sandra Torres,PROD-793,Monitor,3,1657.62,Central,Julie Johnson,Completed,4972.86
+ORD-000204,2025-03-04,CUST-3126,Mrs. Diane Reyes,PROD-726,Desktop,2,625.49,West,Tracy Montoya,Cancelled,1250.98
+ORD-000094,2025-02-18,CUST-5460,Jessica Reese,PROD-612,Router,8,881.14,Central,Michael Nelson,Completed,7049.12
+ORD-000603,2024-12-20,CUST-8331,Linda Rich,PROD-506,Laptop,1,1966.08,Central,Nicole Davis,Completed,1966.08
+ORD-000069,2025-09-22,CUST-8758,Jill Moore,PROD-785,Desktop,10,1896.04,West,Joanna Walton,Shipped,18960.4
+ORD-000954,2024-08-20,CUST-6483,Susan Walters,PROD-183,Cable,1,1980.63,South,Debra Mitchell,Cancelled,1980.63
+ORD-000285,2025-11-11,CUST-6152,Patricia Vaughn,PROD-116,Keyboard,10,296.94,West,Teresa Richardson,Completed,2969.4
+ORD-000866,2025-07-19,CUST-3703,Vanessa Ford,PROD-423,Printer,3,1115.79,West,Michael Lopez,Completed,3347.37
+ORD-000435,2025-11-11,CUST-1749,Diana Stokes,PROD-405,Mouse,8,1458.39,Central,Hunter Silva,Shipped,11667.12
+ORD-000154,2024-02-08,CUST-6802,Kristen Willis,PROD-173,Webcam,1,878.08,West,Crystal Schroeder,Completed,878.08
+ORD-000076,2025-05-19,CUST-7209,Jennifer Martin,PROD-444,Laptop,8,1703.4,South,Cameron Dean,Cancelled,13627.2
+ORD-000789,2024-04-08,CUST-1691,Jodi Carter,PROD-942,Mouse,10,614.79,Central,Jillian Harris,Cancelled,6147.9
+ORD-000581,2025-07-08,CUST-6113,John Griffin,PROD-430,Monitor,1,1492.0,Central,Katelyn Rodriguez,Completed,1492.0
+ORD-000189,2025-10-18,CUST-9897,Ann Wheeler,PROD-584,Mouse,1,1509.05,South,Kevin Best,Shipped,1509.05
+ORD-000272,2024-06-19,CUST-6886,Michael Schmidt,PROD-415,Mouse,6,1030.5,West,Amy Gutierrez,Cancelled,6183.0
+ORD-000237,2025-06-27,CUST-8739,Jason Ortiz,PROD-202,Monitor,1,1929.39,South,Beth Stewart,Cancelled,1929.39
+ORD-000488,2024-09-03,CUST-2738,Margaret Hensley MD,PROD-396,Mouse,10,182.15,West,Stephanie Evans,Cancelled,1821.5
+ORD-000560,2024-09-10,CUST-5773,Tanner Austin,PROD-827,Mouse,10,1292.84,East,Tina Fleming,Cancelled,12928.4
+ORD-000118,2025-02-17,CUST-5161,Danny Skinner,PROD-570,Mouse,1,1798.83,West,Travis Holland,Shipped,1798.83
+ORD-000881,2024-12-06,CUST-8825,Carlos Clarke,PROD-407,Monitor,3,1371.78,East,David Washington,Pending,4115.34
+ORD-000513,2025-02-14,CUST-3406,Daniel Fitzpatrick MD,PROD-157,Monitor,5,1845.67,Central,Michael Meadows,Cancelled,9228.35
+ORD-000598,2025-01-21,CUST-5075,Linda Elliott,PROD-683,Monitor,9,1500.9,West,Nathan Stanley,Completed,13508.1
+ORD-000644,2025-02-07,CUST-8400,Richard Kelly,PROD-192,Router,2,367.75,Central,Katherine Doyle,Pending,735.5
+ORD-000117,2024-12-27,CUST-7267,William Lynch,PROD-734,Keyboard,8,1826.53,South,Christopher Pierce,Pending,14612.24
+ORD-000207,2024-11-20,CUST-4694,Thomas Velasquez,PROD-454,Router,5,1693.41,East,Tara Perry,Pending,8467.05
+ORD-000058,2024-09-24,CUST-9976,Travis Mccall,PROD-556,Monitor,8,905.64,South,Mary Martinez,Shipped,7245.12
+ORD-000729,2025-03-30,CUST-3483,Matthew White,PROD-816,Headphones,7,1153.53,Central,John Martin,Cancelled,8074.71
+ORD-000981,2025-05-23,CUST-7125,Danny Harris DVM,PROD-638,Printer,8,952.78,Central,Deborah Francis,Cancelled,7622.24
+ORD-000370,2025-02-10,CUST-4246,Holly Carson,PROD-943,Webcam,6,1375.71,North,Nathan Payne,Shipped,8254.26
+ORD-000269,2025-05-25,CUST-1647,Stephanie Foster,PROD-994,Desktop,4,1611.25,Central,Raymond Thomas,Pending,6445.0
+ORD-000047,2025-02-12,CUST-5349,Jacob Tran,PROD-139,Desktop,10,874.78,East,Andrew Diaz,Cancelled,8747.8
+ORD-000350,2024-09-21,CUST-6077,Robin Wheeler,PROD-180,Router,4,1948.88,South,Ashley Wright,Shipped,7795.52
+ORD-000196,2025-06-11,CUST-7001,Betty Fletcher,PROD-470,Webcam,10,74.45,South,Justin Schneider,Cancelled,744.5
+ORD-000103,2024-11-14,CUST-4681,Marc Lynch,PROD-961,Desktop,8,1894.65,South,Theresa Clark,Cancelled,15157.2
+ORD-000900,2023-12-18,CUST-6533,Eric Davidson,PROD-540,Desktop,10,461.11,Central,Becky Wade,Pending,4611.1
+ORD-000746,2024-10-30,CUST-5934,Kyle Smith,PROD-456,Webcam,1,1119.84,South,Diana Fuller,Completed,1119.84
+ORD-000894,2024-11-27,CUST-1340,Anita Luna,PROD-265,Mouse,4,943.79,West,Willie Lara,Pending,3775.16
+ORD-000264,2025-04-04,CUST-3869,Shelley Fitzgerald,PROD-741,Webcam,9,996.29,East,Charles Clark,Cancelled,8966.61
+ORD-000444,2024-08-07,CUST-8483,William Oconnor,PROD-403,Mouse,8,109.66,South,Mark Freeman,Completed,877.28
+ORD-000793,2024-07-23,CUST-3668,Cynthia Park,PROD-695,Laptop,3,646.17,South,Evan Reyes,Shipped,1938.51
+ORD-000305,2025-08-18,CUST-8052,Melissa Russell,PROD-208,Laptop,2,524.89,Central,Clinton Medina,Pending,1049.78
+ORD-000342,2023-12-22,CUST-4490,Unknown Customer,PROD-743,Monitor,7,1235.99,West,Erin Cook,Pending,8651.93
+ORD-000314,2024-11-02,CUST-8501,Sean Figueroa,PROD-732,Monitor,5,1838.18,Central,Juan Silva,Completed,9190.9
+ORD-000150,2024-12-31,CUST-1815,Teresa Ramirez,PROD-790,Desktop,5,891.79,West,Claudia Wallace,Cancelled,4458.95
+ORD-000125,2024-04-13,CUST-5210,Andrew Shaw MD,PROD-944,Printer,5,1495.65,East,Shelly Alexander,Completed,7478.25
+ORD-000847,2025-12-14,CUST-2999,Michael Carlson,PROD-647,Keyboard,8,783.06,West,Lisa Miller,Shipped,6264.48
+ORD-000886,2025-02-03,CUST-5248,Thomas Sullivan,PROD-992,Desktop,7,1073.41,Unknown,Mr. Jimmy Flores Jr.,Cancelled,7513.87
+ORD-000051,2025-12-08,CUST-7211,Michael Moss,PROD-793,Monitor,10,1142.52,West,Christopher Haynes,Completed,11425.2
+ORD-000354,2024-01-05,CUST-5456,Mr. Thomas Miller,PROD-636,Desktop,5,1427.52,Central,Monica Bailey,Completed,7137.6
+ORD-000143,2024-02-13,CUST-7730,Vincent Dalton,PROD-462,Webcam,1,1937.11,Central,Veronica Coffey,Shipped,1937.11
+ORD-000471,2025-08-18,CUST-5712,Joseph Cooper,PROD-809,Laptop,7,781.23,Unknown,James Washington,Completed,5468.61
+ORD-000400,2024-04-13,CUST-2584,Eric Dixon,PROD-187,Headphones,9,833.83,Central,Robert Herrera,Pending,7504.47
+ORD-000930,2025-05-17,CUST-9548,Jennifer Washington,PROD-293,Printer,9,1794.76,North,Randy Rodriguez,Pending,16152.84
+ORD-000321,2024-10-31,CUST-3755,Joseph Hill,PROD-899,Printer,10,1487.61,West,Alicia Li,Completed,14876.1
+ORD-000020,2025-11-29,CUST-7932,Fred Smith,PROD-316,Router,4,1428.77,West,Sherry Decker,Shipped,5715.08
+ORD-000908,2024-04-06,CUST-7706,Joseph Watson,PROD-569,Router,6,1888.04,West,Mr. Thomas Garcia,Pending,11328.24
+ORD-000851,2024-05-01,CUST-9973,Thomas Brown,PROD-855,Headphones,8,1393.47,North,Daniel King,Pending,11147.76
+ORD-000895,2024-07-28,CUST-6556,Nicholas Hurst,PROD-716,Printer,3,1767.52,West,Jennifer Houston,Cancelled,5302.56
+ORD-000408,2025-01-15,CUST-2609,Scott Smith,PROD-989,Keyboard,3,607.96,West,Jack Mora,Shipped,1823.88
+ORD-000538,2024-01-23,CUST-4985,Jessica Richards,PROD-875,Headphones,8,1366.37,Central,Priscilla Kent,Completed,10930.96
+ORD-000694,2023-12-22,CUST-8421,Daniel Foley,PROD-644,Mouse,7,1234.99,West,Rodney Norris,Pending,8644.93
+ORD-000039,2024-08-06,CUST-5533,Timothy Walls,PROD-145,Laptop,6,1544.53,East,Marc Hart,Pending,9267.18
+ORD-000176,2025-05-26,CUST-3267,Kelsey Parker,PROD-993,Mouse,1,1285.95,East,William Brown,Completed,1285.95
+ORD-000246,2024-12-03,CUST-1187,Anthony Gonzales,PROD-367,Headphones,4,133.63,North,Mr. Lawrence Edwards,Cancelled,534.52
+ORD-000893,2024-10-20,CUST-7834,Scott Wood,PROD-584,Desktop,8,1249.17,East,Dustin Bell,Cancelled,9993.36
+ORD-000722,2024-08-28,CUST-6759,Carlos Delgado,PROD-324,Mouse,5,394.23,North,Melinda Harris,Completed,1971.15
+ORD-000925,2024-02-09,CUST-7910,Rebekah Crosby,PROD-149,Mouse,5,439.01,West,Adam Craig,Completed,2195.05
+ORD-000155,2025-08-20,CUST-8033,April Garrison,PROD-687,Webcam,7,586.14,West,Carlos King,Completed,4102.98
+ORD-000639,2024-04-08,CUST-8496,Nancy Kennedy,PROD-352,Webcam,7,1554.67,Central,Javier Taylor,Cancelled,10882.69
+ORD-000288,2025-03-23,CUST-7499,Angela Griffin,PROD-892,Headphones,1,1271.9,West,Angela Elliott,Cancelled,1271.9
+ORD-000626,2024-06-05,CUST-1352,Crystal Stewart,PROD-140,Keyboard,9,616.81,West,Kelli Smith,Cancelled,5551.29
+ORD-000570,2025-04-01,CUST-9767,Preston Kim,PROD-108,Printer,8,606.22,West,Matthew Wells,Shipped,4849.76
+ORD-000018,2025-06-27,CUST-6038,Jonathan White,PROD-345,Laptop,4,1757.24,North,Sheila Evans,Completed,7028.96
+ORD-000128,2025-10-14,CUST-5951,Tiffany Sims,PROD-764,Webcam,2,288.16,North,Katherine Weaver,Shipped,576.32
+ORD-000323,2025-04-11,CUST-7965,Robin Adams,PROD-204,Keyboard,5,1750.87,North,Jake Sullivan,Cancelled,8754.35
+ORD-000256,2024-09-25,CUST-7184,Christina Hicks,PROD-484,Desktop,9,274.65,East,Amber Taylor,Completed,2471.85
+ORD-000791,2025-11-26,CUST-5713,Unknown Customer,PROD-527,Monitor,8,1814.52,South,Mrs. Bethany Phillips,Completed,14516.16
+ORD-000191,2024-04-12,CUST-8204,Joanna Shepherd,PROD-495,Headphones,3,997.44,West,Vickie Miller,Shipped,2992.32
+ORD-000116,2025-04-15,CUST-3385,Anthony Adams,PROD-350,Router,7,1136.2,South,Dwayne Gilmore,Pending,7953.4
+ORD-000666,2025-08-10,CUST-8546,Joshua White,PROD-985,Router,6,930.32,West,Danielle James,Completed,5581.92
+ORD-000607,2024-03-29,CUST-6319,Ralph Kent,PROD-911,Printer,3,981.67,Central,Kyle Stephens,Completed,2945.01
+ORD-000181,2024-04-28,CUST-1086,Lisa Collier,PROD-181,Laptop,1,439.15,South,Unassigned,Cancelled,439.15
+ORD-000302,2025-07-07,CUST-2211,Laura Barton,PROD-559,Cable,8,1168.67,Central,Cynthia Walter,Cancelled,9349.36
+ORD-000830,2025-02-04,CUST-5945,Heather Maldonado,PROD-616,Mouse,7,1330.28,East,Mark Benjamin,Pending,9311.96
+ORD-000781,2024-12-29,CUST-7580,John Bell,PROD-732,Keyboard,8,721.21,East,Christopher Tate,Completed,5769.68
+ORD-000740,2025-06-21,CUST-7983,Michelle Martinez,PROD-445,Webcam,6,250.4,Central,Jerry Cox,Pending,1502.4
+ORD-000716,2024-08-18,CUST-8803,Mr. Brandon Gonzalez,PROD-864,Router,4,765.8,West,Kristina Marquez,Cancelled,3063.2
+ORD-000373,2025-07-11,CUST-4066,Heather Page,PROD-381,Mouse,8,1768.01,North,Carol Taylor,Pending,14144.08
+ORD-000046,2024-11-24,CUST-9346,Jessica Smith,PROD-509,Router,6,1879.08,North,Stephen Mckee,Shipped,11274.48
+ORD-000978,2024-01-03,CUST-5819,Maria Sims,PROD-908,Monitor,6,501.87,East,Valerie Gonzalez,Pending,3011.22
+ORD-000158,2025-08-12,CUST-6562,Kevin Hayes,PROD-326,Headphones,3,161.99,North,Luis Acosta,Pending,485.97
+ORD-000803,2024-09-08,CUST-4962,Alexandra Gibson,PROD-617,Cable,2,207.22,Central,Laura Rivera,Completed,414.44
+ORD-000172,2024-10-23,CUST-1618,Patrick Bonilla,PROD-777,Headphones,10,270.79,West,Joseph Bennett,Pending,2707.9
+ORD-000017,2024-07-11,CUST-9689,Gina Carter,PROD-100,Cable,6,982.33,North,Aaron Bowen,Shipped,5893.98
+ORD-000512,2024-05-20,CUST-3095,Sandra Dudley,PROD-687,Cable,3,278.1,Central,Jason Martin,Completed,834.3
+ORD-000049,2025-08-13,CUST-6967,Shelly Dickson,PROD-541,Desktop,6,1250.08,North,Tammy Young,Shipped,7500.48
+ORD-000192,2025-05-01,CUST-9507,David Kim,PROD-373,Desktop,7,167.06,Central,Joseph Moore,Pending,1169.42
+ORD-000906,2025-04-17,CUST-5698,Brandon Goodwin,PROD-617,Monitor,2,539.37,West,Shelia Serrano,Shipped,1078.74
+ORD-000516,2024-04-30,CUST-9369,Sarah Ward,PROD-370,Monitor,6,1845.48,Central,Jessica Wilson,Completed,11072.88
+ORD-000735,2025-07-10,CUST-8361,James Hubbard,PROD-116,Laptop,6,121.55,North,Cheryl Gonzales,Cancelled,729.3
+ORD-000741,2025-01-26,CUST-4493,Monica Hester,PROD-882,Laptop,10,355.16,North,Caitlin Pierce,Completed,3551.6
+ORD-000481,2025-10-23,CUST-7143,Juan Cooper,PROD-626,Router,8,978.74,East,Deanna Rivas,Pending,7829.92
+ORD-000284,2024-09-21,CUST-2218,Amy Wilson,PROD-800,Mouse,9,1131.38,North,Jared Shaw,Pending,10182.42
+ORD-000775,2024-01-25,CUST-3634,John Lowe,PROD-828,Router,5,372.74,South,Anthony Simmons,Pending,1863.7
+ORD-000707,2024-11-09,CUST-6628,Connor Cooper,PROD-647,Laptop,8,913.53,West,Patricia Jackson,Shipped,7308.24
+ORD-000226,2024-11-18,CUST-1436,William Gould,PROD-711,Printer,5,1934.47,Central,Mark Cox,Pending,9672.35
+ORD-000027,2025-12-12,CUST-2235,Laura Sanchez,PROD-553,Router,2,110.67,Central,Jason Davis,Completed,221.34
+ORD-000843,2024-04-04,CUST-5498,Carol Wood,PROD-550,Webcam,5,1727.17,North,David Perkins,Cancelled,8635.85
+ORD-000438,2024-04-29,CUST-1323,Kevin Drake,PROD-149,Desktop,7,894.19,North,Suzanne Johnson,Shipped,6259.33
+ORD-000365,2025-04-23,CUST-7102,Tamara Arias,PROD-569,Desktop,10,200.2,South,Christopher Roberts,Cancelled,2002.0
+ORD-000230,2024-08-17,CUST-2020,Danielle Wilson,PROD-822,Monitor,9,422.61,East,Kathryn Hughes,Cancelled,3803.49
+ORD-000038,2024-08-18,CUST-4335,Christina Moran,PROD-803,Mouse,9,982.18,North,James Powers,Completed,8839.62
+ORD-000670,2024-12-24,CUST-6152,Christina Clay,PROD-826,Laptop,5,833.6,West,Claudia Rodriguez,Pending,4168.0
+ORD-000147,2024-12-11,CUST-3972,Elizabeth Ortiz,PROD-990,Monitor,10,1318.12,North,Tracy Torres,Pending,13181.2
+ORD-000375,2025-06-15,CUST-6883,Kenneth Farley,PROD-591,Router,8,694.63,Central,Stephanie Ochoa,Shipped,5557.04
+ORD-000688,2024-06-27,CUST-7566,Theresa Hansen,PROD-704,Webcam,4,1245.54,Central,Nichole Miranda,Pending,4982.16
+ORD-000917,2024-01-08,CUST-4868,Ryan Mcmahon,PROD-924,Cable,10,1432.15,Central,Hannah Martin,Pending,14321.5
+ORD-000759,2025-03-02,CUST-2361,Alyssa Thompson,PROD-671,Laptop,7,1900.37,South,George Chambers,Shipped,13302.59
+ORD-000784,2024-12-25,CUST-8006,Glen Cervantes,PROD-478,Webcam,6,34.26,East,Rachel Graham,Shipped,205.56
+ORD-000921,2025-05-23,CUST-9172,Catherine Kelly,PROD-751,Webcam,8,1381.15,West,Daniel Perez,Cancelled,11049.2
+ORD-000931,2024-06-28,CUST-5504,David Dunlap Jr.,PROD-905,Keyboard,4,1661.08,Central,Sandra Jimenez,Cancelled,6644.32
+ORD-000504,2024-01-21,CUST-4834,Earl Luna,PROD-143,Keyboard,9,1816.37,East,Gail Barron,Cancelled,16347.33
+ORD-000896,2025-03-25,CUST-6902,Daniel Wells,PROD-915,Printer,3,1247.47,East,Victoria Jones,Completed,3742.41
+ORD-000580,2024-08-16,CUST-1549,Daniel Singh,PROD-303,Printer,2,1047.07,South,Ryan Taylor,Cancelled,2094.14
+ORD-000161,2024-04-10,CUST-8354,Donald Schultz,PROD-797,Cable,10,653.18,East,Erika Vang,Pending,6531.8
+ORD-000706,2024-06-22,CUST-2281,Ricardo Morris,PROD-635,Cable,2,498.01,North,Ann Powers,Shipped,996.02
+ORD-000757,2024-09-13,CUST-3440,Marcia Smith,PROD-687,Laptop,7,1960.57,North,Douglas Tyler,Cancelled,13723.99
+ORD-000153,2025-04-26,CUST-1126,Alison Buchanan,PROD-609,Webcam,3,267.08,Central,Cameron Cunningham,Pending,801.24
+ORD-000801,2025-07-21,CUST-1971,Julie Miller,PROD-580,Desktop,5,96.13,East,Ann Kennedy,Completed,480.65
+ORD-000755,2025-01-06,CUST-3568,Christopher Lynch DDS,PROD-908,Cable,3,1160.46,Central,April Johnson,Pending,3481.38
+ORD-000815,2024-11-16,CUST-7269,Marissa Nelson,PROD-719,Headphones,3,612.48,Central,Robert Scott,Completed,1837.44
+ORD-000112,2024-05-05,CUST-3529,Jessica Olsen DVM,PROD-176,Printer,5,683.74,West,Jason Morris,Completed,3418.7
+ORD-000227,2025-08-30,CUST-8871,Caitlin Johnson,PROD-274,Router,10,1551.47,West,Megan Kim,Pending,15514.7
+ORD-000884,2024-04-20,CUST-9248,Andrew Stewart,PROD-116,Desktop,8,367.31,South,David Lopez,Cancelled,2938.48
+ORD-000104,2024-05-28,CUST-5781,Brad Allen,PROD-621,Mouse,7,1671.1,West,Brooke Ortiz,Pending,11697.7
+ORD-000422,2025-02-05,CUST-3292,Randy Hayes,PROD-838,Laptop,8,1994.96,East,Samuel Davis,Cancelled,15959.68
+ORD-000420,2025-08-30,CUST-7131,Ronnie Nguyen,PROD-674,Cable,10,572.53,North,David Harding,Cancelled,5725.3
+ORD-000809,2024-12-27,CUST-8793,Joseph Johnson,PROD-795,Headphones,3,35.44,West,Dr. Linda Underwood,Completed,106.32
+ORD-000587,2025-09-03,CUST-6189,Miss Nicole Taylor,PROD-671,Headphones,8,1469.05,North,Keith Knight,Cancelled,11752.4
+ORD-000673,2025-01-08,CUST-8921,Luke Galvan,PROD-850,Router,5,1553.31,South,Lori Brown DDS,Completed,7766.55
+ORD-000120,2025-12-02,CUST-8484,Nicole Taylor,PROD-965,Mouse,4,1998.75,West,Raymond Dickerson,Completed,7995.0
+ORD-000054,2025-08-08,CUST-1757,Martin Ross,PROD-350,Printer,10,1700.98,North,Ms. Teresa Wilson,Cancelled,17009.8
+ORD-000404,2024-09-11,CUST-3422,Rachel Le,PROD-954,Cable,5,646.3,North,Cameron Norman,Completed,3231.5
+ORD-000208,2024-10-19,CUST-5496,Cynthia Vang,PROD-228,Mouse,10,1071.62,Central,Alfred Galvan,Pending,10716.2
+ORD-000659,2024-10-31,CUST-6185,Jessica Wright,PROD-365,Router,10,1990.1,East,Maria Clayton,Pending,19901.0
+ORD-000910,2025-10-04,CUST-9516,Kristen Avila,PROD-402,Webcam,7,1772.71,Central,Joe Jones,Shipped,12408.97
+ORD-000979,2025-06-13,CUST-9011,Amber Williamson,PROD-314,Desktop,8,1584.08,Central,Brittany Rubio,Completed,12672.64
+ORD-000009,2024-07-11,CUST-4598,Melinda Jones,PROD-801,Headphones,1,465.81,North,Kimberly Sanchez,Shipped,465.81
+ORD-000870,2025-05-24,CUST-3757,Anthony Reyes,PROD-867,Router,5,1130.86,Central,Andrew Richardson,Pending,5654.3
+ORD-000037,2025-11-07,CUST-2753,Lauren Williams,PROD-860,Router,3,551.97,Central,Matthew Cunningham,Pending,1655.91
+ORD-000652,2025-07-11,CUST-9967,Mark Anderson,PROD-384,Cable,9,1642.04,South,Alyssa Alvarado,Completed,14778.36
+ORD-000254,2024-09-23,CUST-2044,Angel Gordon,PROD-654,Laptop,2,1972.41,West,Diana Hays,Completed,3944.82
+ORD-000304,2024-05-01,CUST-6816,Jessica Simpson,PROD-270,Cable,1,1130.81,West,Teresa Powers,Shipped,1130.81
+ORD-000911,2025-09-13,CUST-6139,Alan Bailey,PROD-452,Laptop,5,1801.41,Central,Brenda Ramos,Pending,9007.05
+ORD-000572,2024-08-04,CUST-3675,Suzanne Norton,PROD-832,Webcam,7,448.98,North,Jacqueline Herring,Cancelled,3142.86
+ORD-000624,2025-06-08,CUST-5792,James Webb,PROD-988,Webcam,4,1959.79,Central,Gerald Rowe,Completed,7839.16
+ORD-000765,2024-08-17,CUST-2097,Denise Miller,PROD-674,Keyboard,3,1962.69,South,Jacqueline Gallegos,Completed,5888.07
+ORD-000993,2024-05-07,CUST-8559,David Mccarthy,PROD-448,Desktop,6,1693.15,West,Zachary Ho,Cancelled,10158.9
+ORD-000263,2024-03-11,CUST-3347,Jeremy Barnes,PROD-776,Router,4,832.98,East,Damon Shaw,Completed,3331.92
+ORD-000611,2024-11-01,CUST-4617,Kristin White,PROD-256,Laptop,7,1942.37,Central,Karen Hinton,Completed,13596.59
+ORD-000298,2024-06-26,CUST-4290,Christopher Lopez,PROD-590,Headphones,3,1929.5,East,Pamela Johnson,Shipped,5788.5
+ORD-000415,2025-02-09,CUST-5237,Ryan Wiley,PROD-866,Desktop,5,64.63,North,April Sandoval,Pending,323.15
+ORD-000151,2024-06-17,CUST-7785,Ariana Jennings,PROD-379,Keyboard,9,236.5,West,Vanessa Howard,Completed,2128.5
+ORD-000849,2024-02-29,CUST-5489,Shari Hatfield,PROD-987,Desktop,8,947.47,West,Julie Sims,Shipped,7579.76
+ORD-000641,2025-03-02,CUST-1694,Brett Martin,PROD-998,Keyboard,9,1080.36,North,David Combs,Cancelled,9723.24
+ORD-000957,2024-07-15,CUST-1891,David Lara,PROD-941,Headphones,9,1590.28,North,Casey Phelps,Cancelled,14312.52
+ORD-000551,2025-02-17,CUST-7866,Patrick Harris,PROD-817,Headphones,6,1710.11,East,Shannon Ramos,Cancelled,10260.66
+ORD-000852,2025-04-09,CUST-3229,Olivia Williams,PROD-103,Unknown Product,4,1260.31,East,Tammy Thompson,Completed,5041.24
+ORD-000489,2024-04-11,CUST-1504,Cynthia Brown,PROD-585,Monitor,9,447.53,West,Rhonda Powell,Shipped,4027.77
+ORD-000711,2024-11-30,CUST-5603,Gary Singh,PROD-381,Mouse,1,1485.44,Central,Joshua Christensen,Pending,1485.44
+ORD-000148,2025-01-02,CUST-1502,David Medina,PROD-193,Router,4,758.63,West,Jacob Avery,Shipped,3034.52
+ORD-000778,2024-12-12,CUST-2990,Anna Lang,PROD-125,Webcam,8,1539.35,West,Anne Collins,Shipped,12314.8
+ORD-000951,2024-05-09,CUST-5494,Christy Hayden,PROD-296,Laptop,9,1232.77,Central,Julie Giles,Cancelled,11094.93
+ORD-000660,2024-06-05,CUST-9132,Jay Allen,PROD-632,Printer,8,1617.88,Central,Susan Aguirre,Pending,12943.04
+ORD-000349,2024-12-23,CUST-9209,Kimberly Mclean,PROD-885,Webcam,7,1406.6,North,Jennifer Johnson,Pending,9846.2
+ORD-000464,2025-10-20,CUST-3185,Laura Young,PROD-241,Webcam,10,1403.03,Central,James Nash,Shipped,14030.3
+ORD-000326,2024-04-28,CUST-9720,Ryan Newman,PROD-387,Cable,9,345.07,East,William Dickson,Shipped,3105.63
+ORD-000187,2025-04-17,CUST-8840,Jeremiah Harrison,PROD-746,Monitor,3,135.57,West,Rebecca Vargas,Completed,406.71
+ORD-000124,2024-08-20,CUST-3153,Michele Shepherd,PROD-192,Mouse,6,1497.49,South,Matthew Hoover,Pending,8984.94
+ORD-000920,2024-03-02,CUST-8309,Tami York,PROD-179,Headphones,9,811.48,Central,Michael Lopez,Cancelled,7303.32
+ORD-000609,2025-05-08,CUST-8115,Robert Ortiz,PROD-526,Desktop,4,1497.88,Central,Jeffery Richards,Completed,5991.52
+ORD-000144,2025-09-01,CUST-9313,Ann Foster,PROD-317,Monitor,8,456.25,North,Caleb Richardson,Shipped,3650.0
+ORD-000702,2025-06-10,CUST-8444,Anthony Dennis,PROD-621,Webcam,9,1641.94,West,Jeremy Larson,Shipped,14777.46
+ORD-000198,2025-05-01,CUST-5566,Katie Smith,PROD-355,Desktop,1,1473.99,West,Trevor Peterson,Cancelled,1473.99
+ORD-000610,2024-07-06,CUST-7266,Jessica Diaz,PROD-155,Mouse,9,91.95,Central,Michael Fischer,Pending,827.55
+ORD-000280,2025-07-06,CUST-5379,David Lopez,PROD-914,Webcam,2,752.37,West,Rachel Bradley,Cancelled,1504.74
+ORD-000294,2025-08-02,CUST-5397,Monica Stuart,PROD-604,Monitor,2,342.74,East,Steven West,Cancelled,685.48
+ORD-000897,2025-03-19,CUST-3115,Ann Ortiz,PROD-277,Keyboard,3,1215.44,North,Jennifer Peters,Cancelled,3646.32
+ORD-000401,2024-10-15,CUST-7342,Pamela Santos,PROD-938,Router,7,1931.6,West,Emily Kim,Pending,13521.2
+ORD-000123,2024-08-22,CUST-3240,Veronica Allen,PROD-743,Desktop,1,624.78,West,Scott Jenkins,Completed,624.78
+ORD-000184,2025-07-03,CUST-2402,Maria Hernandez,PROD-636,Headphones,2,1907.27,Central,David Thompson,Completed,3814.54
+ORD-000203,2024-06-15,CUST-4878,Emily Stokes,PROD-909,Printer,1,728.18,Central,Russell Richardson,Shipped,728.18
+ORD-000439,2025-06-13,CUST-3508,Keith Thomas,PROD-310,Laptop,5,847.53,North,Sara Cochran,Shipped,4237.65
+ORD-000247,2025-06-26,CUST-7642,William Reed,PROD-802,Router,5,1383.68,East,Philip Robertson,Shipped,6918.4
+ORD-000416,2025-10-06,CUST-4511,Elizabeth Harris,PROD-977,Keyboard,4,1358.61,East,Mrs. Tonya Kaufman,Cancelled,5434.44
+ORD-000837,2025-10-26,CUST-6087,Natalie Hall,PROD-575,Printer,9,1982.67,West,Nicolas Burns,Completed,17844.03
+ORD-000825,2025-01-02,CUST-6282,Joshua Reynolds,PROD-686,Desktop,8,209.11,South,Ashley Alexander,Shipped,1672.88
+ORD-000975,2025-08-04,CUST-5998,Pamela Bradford,PROD-567,Keyboard,6,1620.88,South,Rebecca Flores,Cancelled,9725.28
+ORD-000828,2024-10-15,CUST-7586,Kaylee Case,PROD-923,Keyboard,10,1488.35,North,Jeffrey Anthony DDS,Completed,14883.5
+ORD-000955,2024-04-19,CUST-5095,Kyle Sullivan,PROD-301,Monitor,6,628.5,North,Corey Sanchez,Completed,3771.0
+ORD-000130,2025-04-22,CUST-9850,Ashlee Jackson,PROD-529,Cable,3,1771.97,North,Allen Nguyen,Cancelled,5315.91
+ORD-000638,2025-06-01,CUST-1245,Brett Nelson,PROD-376,Webcam,4,1487.31,South,Jeffrey James,Pending,5949.24
+ORD-000403,2025-05-17,CUST-3067,Natalie Wilson,PROD-143,Webcam,2,1976.68,West,Meredith Martin,Pending,3953.36
+ORD-000845,2023-12-21,CUST-3374,Timothy Mann,PROD-471,Printer,6,1644.52,North,Diane Steele,Completed,9867.12
+ORD-000831,2024-02-25,CUST-5116,Samuel Peterson,PROD-739,Router,8,1346.4,Central,Paige Roberts,Pending,10771.2
+ORD-000736,2025-11-02,CUST-3440,Ronald Murray,PROD-858,Cable,4,1850.38,North,Louis Brown,Pending,7401.52
+ORD-000982,2024-10-08,CUST-1599,Scott Greene,PROD-312,Keyboard,4,909.64,South,Diane Byrd MD,Cancelled,3638.56
+ORD-000220,2024-08-13,CUST-5728,Virginia Daniels,PROD-175,Webcam,9,906.21,Central,Paul Lee,Shipped,8155.89
+ORD-000642,2024-02-29,CUST-1807,George Ward,PROD-294,Mouse,8,802.1,East,Tara Scott,Shipped,6416.8
+ORD-000984,2025-03-13,CUST-3200,Judith Smith,PROD-869,Desktop,5,894.57,East,Frank Steele,Pending,4472.85
+ORD-000811,2025-07-09,CUST-3764,Amy Baker,PROD-166,Headphones,4,683.88,Central,Amy Marshall,Cancelled,2735.52
+ORD-000868,2024-08-31,CUST-9108,Elizabeth Mullins,PROD-141,Printer,6,1977.75,Central,Lisa Johnston,Cancelled,11866.5
+ORD-000989,2025-10-28,CUST-6394,Brandon Page,PROD-356,Mouse,5,389.38,Central,David Edwards,Pending,1946.9
+ORD-000625,2025-05-29,CUST-8940,Kevin Johnson,PROD-987,Cable,9,185.16,South,Austin Schultz,Cancelled,1666.44
+ORD-000904,2024-04-08,CUST-3736,Shawn Taylor,PROD-745,Desktop,4,1822.86,South,Dominic Barnes,Shipped,7291.44
+ORD-000820,2024-03-20,CUST-3560,Barbara Gates,PROD-618,Laptop,7,534.15,Central,Matthew Yoder,Cancelled,3739.05
+ORD-000807,2024-07-19,CUST-2347,Luis Hill,PROD-435,Printer,2,775.71,West,Patrick Munoz,Shipped,1551.42
+ORD-000510,2024-08-06,CUST-2938,Brian Meyer,PROD-776,Keyboard,7,1624.23,North,Mercedes Barnes,Cancelled,11369.61
+ORD-000268,2024-12-30,CUST-2295,Gregory Peck,PROD-560,Headphones,2,1075.91,South,Denise Martinez,Completed,2151.82
+ORD-000882,2024-07-27,CUST-5841,Amber Gomez,PROD-682,Laptop,9,162.3,North,Christopher Glass,Completed,1460.7
+ORD-000442,2025-10-02,CUST-8875,Amy Hernandez,PROD-438,Keyboard,1,35.37,North,Brenda Rodriguez,Completed,35.37
+ORD-000497,2025-05-28,CUST-3200,Edwin Brown,PROD-795,Headphones,8,931.07,East,Brenda Gonzalez,Shipped,7448.56
+ORD-000113,2024-03-07,CUST-9742,Erin Steele,PROD-489,Headphones,8,1746.04,North,Tony Cervantes,Completed,13968.32
+ORD-000692,2025-02-26,CUST-3886,Jaime Pierce,PROD-415,Webcam,2,1200.54,Central,Heather Chavez,Cancelled,2401.08
+ORD-000233,2025-09-06,CUST-9011,Sarah Flores,PROD-424,Printer,6,1125.37,East,Austin Daniels,Shipped,6752.22
+ORD-000936,2024-05-02,CUST-2981,Shannon Turner,PROD-153,Keyboard,4,1506.75,Central,Katherine Taylor,Pending,6027.0
+ORD-000608,2024-07-04,CUST-5921,Michael Clarke,PROD-138,Cable,7,166.17,North,Autumn Smith,Shipped,1163.19
+ORD-000672,2024-01-18,CUST-2517,Melissa Barker,PROD-554,Router,1,1600.06,Central,Randy Wright,Pending,1600.06
+ORD-000374,2024-05-25,CUST-9173,Renee Hudson,PROD-521,Unknown Product,8,131.35,East,Linda Jackson,Cancelled,1050.8
+ORD-000664,2024-11-21,CUST-2865,Crystal Hernandez,PROD-802,Headphones,6,798.14,Central,Glenn Collins DDS,Completed,4788.84
+ORD-000234,2025-11-08,CUST-3399,Christopher Mckinney,PROD-397,Laptop,5,1911.07,North,Carrie Ward,Shipped,9555.35
+ORD-000846,2025-08-23,CUST-1895,Melissa Harris,PROD-807,Keyboard,5,1109.93,East,Kelly Jenkins,Shipped,5549.65
+ORD-000677,2025-02-11,CUST-4154,Nicholas Hill,PROD-393,Mouse,9,645.11,West,Suzanne Spencer,Completed,5805.99
+ORD-000318,2024-01-31,CUST-1878,Sara Jones,PROD-986,Headphones,1,974.37,South,Amber Smith,Cancelled,974.37
+ORD-000649,2024-03-23,CUST-2926,Mary Shepard,PROD-234,Keyboard,1,1248.9,East,Angela Jackson,Completed,1248.9
+ORD-000411,2025-05-22,CUST-7609,Cassie Brock,PROD-238,Router,10,67.61,South,Dr. Andrea Marshall,Pending,676.1
+ORD-000966,2024-01-13,CUST-6618,Mary Everett,PROD-398,Headphones,1,1040.18,South,Rachel Allen,Completed,1040.18
+ORD-000710,2025-04-12,CUST-1447,Sheila Wilkins,PROD-393,Printer,2,262.37,North,Michael Rodriguez,Shipped,524.74
+ORD-000359,2025-04-06,CUST-2276,Joanna Jordan,PROD-685,Headphones,2,1009.06,North,Daniel Ramirez,Pending,2018.12
+ORD-000259,2025-02-02,CUST-3541,Justin Wells Jr.,PROD-382,Keyboard,2,74.11,West,Brian Butler,Completed,148.22
+ORD-000745,2025-01-07,CUST-3859,Abigail Andrade,PROD-725,Laptop,10,368.2,West,Kevin Alvarez,Completed,3682.0
+ORD-000628,2024-05-03,CUST-5221,Hayden Shannon,PROD-999,Webcam,1,1888.83,East,Travis Vega,Pending,1888.83
+ORD-000633,2025-03-08,CUST-3384,Joseph Henderson,PROD-844,Laptop,6,1761.46,West,Amanda Reed,Cancelled,10568.76
+ORD-000283,2024-06-16,CUST-2562,Derek Rivera,PROD-640,Laptop,4,430.72,Central,Laura Green,Cancelled,1722.88
+ORD-000377,2024-06-27,CUST-8728,Frank Wright,PROD-642,Headphones,10,1999.22,South,Jenna Thomas,Completed,19992.2
+ORD-000385,2024-07-16,CUST-6846,Isaac Miller,PROD-328,Cable,3,762.98,East,Mariah Williams,Pending,2288.94
+ORD-000225,2024-11-11,CUST-1272,Jeremy West,PROD-477,Headphones,2,1960.0,Central,Susan Mendez,Shipped,3920.0
+ORD-000877,2024-02-14,CUST-2975,Donald Terry,PROD-405,Printer,7,1474.42,East,Shaun Meyer DDS,Pending,10320.94
+ORD-000473,2024-10-19,CUST-2220,Erin Young,PROD-291,Monitor,9,247.51,North,Tammie Prince,Cancelled,2227.59
+ORD-000348,2025-05-22,CUST-1225,Mr. David Hopkins DDS,PROD-368,Keyboard,1,1845.93,West,Angela Ewing,Shipped,1845.93
+ORD-000506,2024-10-25,CUST-5314,Danny Mercer,PROD-692,Router,10,355.96,West,Alex Wagner,Shipped,3559.6
+ORD-000640,2025-11-09,CUST-7457,Kelly Le,PROD-726,Cable,10,1076.96,North,Elizabeth Hart,Completed,10769.6
+ORD-000798,2025-01-15,CUST-2251,Robert Cruz,PROD-219,Monitor,1,964.24,East,Jeff Smith,Shipped,964.24
+ORD-001000,2025-04-13,CUST-5650,Erika Dennis,PROD-310,Keyboard,1,1322.54,North,Tina Carroll,Cancelled,1322.54
+ORD-000974,2023-12-19,CUST-2657,Mark Edwards,PROD-121,Monitor,7,1313.19,North,Christopher Black,Shipped,9192.33
+ORD-000953,2024-05-20,CUST-4678,Charles Hernandez,PROD-148,Mouse,7,1069.5,East,Elizabeth Graham,Completed,7486.5
+ORD-000865,2024-06-19,CUST-5635,Ann Castillo,PROD-997,Mouse,10,1660.88,East,Michael Hodge,Shipped,16608.8
+ORD-000646,2024-09-04,CUST-2494,Logan Sullivan,PROD-216,Printer,6,179.76,West,Angela Cooper,Pending,1078.56
+ORD-000913,2024-03-25,CUST-7627,Brenda Perez,PROD-894,Keyboard,5,177.72,Central,Carlos Miller,Shipped,888.6
+ORD-000557,2024-08-19,CUST-5663,Tina Meyer,PROD-463,Headphones,9,980.11,West,Caitlin Daniels,Completed,8820.99
+ORD-000682,2025-09-25,CUST-8304,Cassandra Johnson,PROD-731,Headphones,5,671.34,South,Corey Johnson,Completed,3356.7
+ORD-000578,2024-06-16,CUST-7429,Manuel Mccullough,PROD-173,Router,8,371.39,East,Jerry Jensen,Cancelled,2971.12
+ORD-000796,2023-12-29,CUST-5932,Stephen Barrett,PROD-377,Headphones,2,1073.5,East,Brandy Taylor,Pending,2147.0
+ORD-000243,2025-03-31,CUST-5833,Thomas Williams,PROD-681,Keyboard,3,1225.8,West,Angela Fry,Cancelled,3677.4
+ORD-000699,2025-03-08,CUST-8130,Richard Weeks,PROD-658,Keyboard,3,954.99,South,Shawn Hamilton,Cancelled,2864.97
+ORD-000941,2024-01-29,CUST-7228,Danielle Wong,PROD-459,Keyboard,10,1682.96,East,Susan Jones,Completed,16829.6
+ORD-000160,2024-10-23,CUST-3504,Brian Joseph,PROD-878,Desktop,3,1903.07,West,Steven Morris,Cancelled,5709.21
+ORD-000525,2024-11-17,CUST-7511,Danielle Reed,PROD-873,Keyboard,7,1108.69,Central,Janice Combs,Cancelled,7760.83
+ORD-000036,2025-01-14,CUST-9666,Cody Larson,PROD-108,Router,5,1864.19,North,Cynthia Wilson,Pending,9320.95
+ORD-000541,2024-09-08,CUST-7536,Jodi Anderson,PROD-789,Headphones,2,1113.56,South,Michael Goodman,Cancelled,2227.12
+ORD-000171,2024-07-16,CUST-4509,Ellen Morgan,PROD-449,Printer,1,460.82,South,Sergio Knight,Pending,460.82
+ORD-000655,2025-02-27,CUST-3906,Mark Ferguson,PROD-566,Cable,6,1863.64,North,Karen Perez,Shipped,11181.84
+ORD-000914,2025-06-05,CUST-3064,Ashley Smith,PROD-632,Router,5,435.33,Central,Mr. Craig Johnson,Shipped,2176.65
+ORD-000096,2024-05-13,CUST-5415,John Hardy,PROD-690,Laptop,3,946.3,West,Kelly Campbell,Shipped,2838.9
+ORD-000564,2025-04-16,CUST-2363,Michael Ayala,PROD-206,Mouse,10,319.0,West,Jessica Garcia,Shipped,3190.0
+ORD-000241,2025-10-04,CUST-9901,Craig Huber,PROD-636,Printer,3,1703.61,West,Mario Mendez,Shipped,5110.83
+ORD-000743,2025-08-05,CUST-2322,Jennifer Collins,PROD-106,Laptop,3,1853.01,Central,Jill Sims,Shipped,5559.03
+ORD-000864,2024-06-20,CUST-6132,Paul Steele,PROD-145,Monitor,8,1744.64,East,Daniel Howard,Shipped,13957.12
+ORD-000575,2025-01-18,CUST-9060,Clinton Jensen,PROD-292,Headphones,1,312.78,Central,Brian Lambert,Completed,312.78
+ORD-000691,2025-02-16,CUST-8972,Erika Watson PhD,PROD-217,Cable,10,931.19,Central,Nicholas Franklin,Completed,9311.9
+ORD-000461,2025-11-03,CUST-1795,Cody Williams,PROD-666,Webcam,10,971.03,Central,Dennis Hood,Pending,9710.3
+ORD-000554,2024-03-18,CUST-9470,Jeffrey Hawkins,PROD-646,Headphones,8,607.07,Central,Kevin Scott,Completed,4856.56
+ORD-000858,2025-10-08,CUST-5636,Jason Wolf,PROD-844,Keyboard,7,368.94,South,Edward Moore,Completed,2582.58
+ORD-000945,2025-09-07,CUST-3843,Gina Mendez,PROD-523,Router,8,1527.31,Central,Jeffrey Crawford,Completed,12218.48
+ORD-000393,2024-07-19,CUST-3703,Danielle Burke,PROD-721,Webcam,3,116.58,East,Dominique Pugh,Pending,349.74
+ORD-000795,2024-09-21,CUST-4002,Brittany Bright,PROD-883,Desktop,10,1507.73,Central,Brandy Jones,Shipped,15077.3
+ORD-000871,2025-05-03,CUST-1067,Andrea Fletcher,PROD-638,Cable,3,838.67,North,William Allen,Pending,2516.01
+ORD-000398,2025-03-17,CUST-5341,Dennis Williams,PROD-193,Router,7,377.91,West,Richard Hunter,Shipped,2645.37
+ORD-000767,2024-11-25,CUST-2038,Rebecca Stein,PROD-481,Headphones,8,977.59,Central,Gerald Webb,Completed,7820.72
+ORD-000915,2025-05-12,CUST-3621,Amy Wilson,PROD-123,Laptop,9,1189.08,South,Austin Contreras,Shipped,10701.72
+ORD-000218,2025-09-21,CUST-8710,Julie Dominguez,PROD-392,Router,1,1695.87,West,Robin Brown,Pending,1695.87
+ORD-000005,2024-02-27,CUST-7201,Ian Cooper,PROD-180,Router,5,1660.52,Central,Andrew Stevens,Shipped,8302.6
+ORD-000769,2025-05-25,CUST-8501,Christine Johnson MD,PROD-189,Unknown Product,7,1796.91,East,Audrey Collins,Completed,12578.37
+ORD-000643,2024-01-01,CUST-7921,Gregory Frazier,PROD-401,Cable,1,1383.01,South,Laura Santos,Cancelled,1383.01
+ORD-000965,2025-12-13,CUST-6861,John Richardson,PROD-418,Cable,9,1553.24,South,Matthew Stein,Cancelled,13979.16
+ORD-000613,2024-11-27,CUST-1807,Tiffany Garcia,PROD-661,Webcam,5,179.31,Central,Rachel Owen,Cancelled,896.55
+ORD-000739,2025-03-19,CUST-2742,Stephanie Khan,PROD-216,Printer,10,1600.36,South,Fred Wong,Completed,16003.6
+ORD-000547,2025-07-21,CUST-7933,Victoria Vega,PROD-589,Router,1,1009.93,West,Antonio Mueller,Pending,1009.93
+ORD-000726,2024-10-31,CUST-7271,Patrick Underwood,PROD-497,Headphones,1,523.89,East,Nancy Hernandez,Pending,523.89
+ORD-000986,2024-01-26,CUST-9151,David Odonnell,PROD-424,Mouse,7,59.19,West,Teresa Coffey DDS,Pending,414.33
+ORD-000684,2025-03-31,CUST-8625,Alexis Mccall,PROD-581,Keyboard,4,296.01,Central,Tanya Collier,Shipped,1184.04
+ORD-000099,2025-10-24,CUST-7561,Duane Mendoza,PROD-933,Router,1,915.1,East,Vincent King,Shipped,915.1
+ORD-000805,2025-07-03,CUST-8777,Debbie Soto,PROD-475,Cable,3,884.94,North,Laura Douglas,Pending,2654.82
+ORD-000574,2024-02-21,CUST-2121,Paul Berger,PROD-286,Monitor,5,229.61,West,Jason Brewer,Cancelled,1148.05
+ORD-000407,2024-04-24,CUST-6431,David Garcia,PROD-807,Keyboard,1,1494.04,East,Miranda Perez,Shipped,1494.04
+ORD-000048,2025-12-10,CUST-9379,Shannon Nolan,PROD-218,Webcam,10,388.26,North,David Garcia,Cancelled,3882.6
+ORD-000033,2024-10-15,CUST-3144,Richard Gibson,PROD-787,Mouse,8,639.19,North,Tyler Cowan,Completed,5113.52
+ORD-000780,2025-11-25,CUST-8243,Clifford Stark,PROD-446,Desktop,8,1801.35,South,Scott Nguyen,Completed,14410.8
+ORD-000840,2025-09-11,CUST-2041,Jonathan Lloyd,PROD-516,Headphones,2,799.82,South,Robert Simmons,Pending,1599.64
+ORD-000201,2024-04-14,CUST-8292,Ronald Wise,PROD-189,Headphones,6,1421.99,Central,Carol Kim,Shipped,8531.94
+ORD-000135,2025-10-03,CUST-3076,Zachary Castaneda,PROD-859,Webcam,9,236.16,North,James Howard,Cancelled,2125.44
+ORD-000028,2025-05-11,CUST-4872,Jeff Owens,PROD-270,Webcam,8,967.9,West,Megan Joyce,Completed,7743.2
+ORD-000947,2025-03-06,CUST-6864,Darrell Newton,PROD-496,Monitor,1,258.28,East,Ryan Davis,Pending,258.28
+ORD-000231,2025-02-25,CUST-6140,Reginald Padilla,PROD-277,Printer,9,691.23,East,Logan Benson,Shipped,6221.07
+ORD-000773,2023-12-28,CUST-3161,Kristin Garcia,PROD-908,Mouse,3,1580.64,South,Kirsten Nelson,Cancelled,4741.92
+ORD-000379,2025-01-20,CUST-3846,Melissa Wiley,PROD-280,Keyboard,10,642.83,East,John Perkins,Completed,6428.3
+ORD-000289,2024-02-02,CUST-7150,Stephanie Harris,PROD-542,Monitor,10,1324.74,North,Carmen Bond,Shipped,13247.4
+ORD-000419,2025-03-20,CUST-8646,Jessica Brandt,PROD-409,Router,10,800.33,North,Dean Edwards,Completed,8003.3
+ORD-000675,2024-09-11,CUST-9558,Jessica Lee,PROD-218,Laptop,5,1865.35,Central,Heather Taylor,Completed,9326.75
+ORD-000392,2024-04-03,CUST-9962,Leah Cruz,PROD-195,Headphones,10,1970.7,West,Emily Taylor,Completed,19707.0
+ORD-000593,2024-09-16,CUST-6285,Haley Sparks,PROD-519,Headphones,2,201.55,North,Adriana Macias,Completed,403.1
+ORD-000499,2024-08-31,CUST-2252,Cassandra Walters,PROD-844,Desktop,1,1700.68,North,Donald Juarez,Cancelled,1700.68
+ORD-000139,2025-05-12,CUST-8048,Breanna Davis,PROD-201,Desktop,9,1444.47,South,Amanda Kramer,Cancelled,13000.23
+ORD-000063,2024-07-24,CUST-6763,Mackenzie Rogers,PROD-405,Webcam,7,1081.06,Central,Nicole Chambers,Pending,7567.42
+ORD-000648,2025-10-17,CUST-3930,Nicole Meyer,PROD-887,Laptop,7,623.04,West,Christopher Dickerson,Shipped,4361.28
+ORD-000129,2025-04-09,CUST-2902,Mark Mccall,PROD-199,Keyboard,9,279.97,West,Nicole Hamilton MD,Shipped,2519.73
+ORD-000521,2024-12-25,CUST-5170,Meghan White,PROD-588,Keyboard,2,573.7,Central,Ian Johnson,Cancelled,1147.4
+ORD-000839,2024-01-24,CUST-1691,Samantha Davis,PROD-839,Printer,1,120.1,North,Sara Brown,Shipped,120.1
+ORD-000065,2025-11-04,CUST-3091,Cheyenne Horton,PROD-737,Router,1,1814.79,Central,David Douglas Jr.,Completed,1814.79
+ORD-000813,2024-12-19,CUST-9379,Joseph Graham,PROD-385,Monitor,8,224.99,East,Robert Reyes,Cancelled,1799.92
+ORD-000015,2025-04-17,CUST-3591,Michael Carlson,PROD-564,Laptop,5,1944.06,South,Kyle Mcdonald,Completed,9720.3
+ORD-000157,2023-12-29,CUST-2734,Anthony Harmon,PROD-349,Webcam,10,806.9,North,Nichole Alvarez,Cancelled,8069.0
+ORD-000041,2024-09-29,CUST-3426,Jeffrey Daniels,PROD-540,Monitor,1,623.43,North,William Roman,Shipped,623.43
+ORD-000380,2025-10-21,CUST-6761,Morgan Simon,PROD-681,Cable,3,1130.59,South,Matthew Howard,Cancelled,3391.77
+ORD-000188,2024-09-15,CUST-1717,Emily Hayes,PROD-910,Keyboard,1,638.04,East,Ronald Jones,Cancelled,638.04
+ORD-000922,2024-03-13,CUST-3364,Emily Owens,PROD-617,Monitor,8,1425.19,South,Kathleen Ward,Completed,11401.52
+ORD-000792,2024-09-28,CUST-5225,Tracy Smith,PROD-743,Printer,2,752.67,Central,Veronica Rodriguez,Completed,1505.34
+ORD-000053,2025-08-25,CUST-4501,Courtney Keller,PROD-623,Printer,3,1321.11,East,Donald Jones,Shipped,3963.33
+ORD-000879,2024-01-02,CUST-7931,Arthur Wiggins,PROD-192,Webcam,6,1231.6,West,Travis Newman,Cancelled,7389.6
+ORD-000338,2025-03-24,CUST-9510,Erika Cruz,PROD-796,Printer,1,26.04,East,James Miller,Completed,26.04
+ORD-000749,2024-04-20,CUST-8424,Lisa Holt,PROD-144,Desktop,1,1850.47,South,Rachel Thompson,Pending,1850.47
+ORD-000720,2024-04-12,CUST-4961,James Taylor,PROD-851,Cable,4,1044.71,South,Kelly Gregory,Shipped,4178.84
+ORD-000725,2024-05-08,CUST-5528,Shawn Acosta,PROD-887,Webcam,6,522.1,North,Sheryl Gutierrez,Shipped,3132.6
+ORD-000296,2024-09-12,CUST-3219,Willie Long,PROD-411,Laptop,7,671.11,Central,William Davenport,Cancelled,4697.77
+ORD-000252,2024-07-22,CUST-9409,Stephen Pena MD,PROD-525,Printer,10,124.9,West,Sarah Jordan,Shipped,1249.0
+ORD-000462,2025-02-27,CUST-3845,Paul Contreras,PROD-848,Monitor,2,780.94,Central,Gregg Weaver,Shipped,1561.88
+ORD-000456,2025-04-01,CUST-6439,Brooke Garcia,PROD-673,Cable,10,951.54,East,Colton Terry,Cancelled,9515.4
+ORD-000271,2024-05-21,CUST-4350,Denise Hoffman,PROD-506,Keyboard,9,650.01,East,Brian Yang,Cancelled,5850.09
+ORD-000816,2025-03-14,CUST-9518,Raymond Curry,PROD-885,Printer,8,411.84,West,Leah Lee,Cancelled,3294.72
+ORD-000863,2025-01-11,CUST-8669,Joseph Mendoza,PROD-235,Desktop,6,1423.41,West,Samantha Chavez,Pending,8540.46
+ORD-000270,2024-01-18,CUST-6455,Miguel Reed,PROD-410,Laptop,4,1874.95,North,David Mendoza,Cancelled,7499.8
+ORD-000202,2024-10-31,CUST-3580,Nathan Montes,PROD-828,Monitor,6,1022.42,North,Nicole Bowers,Pending,6134.52
+ORD-000162,2025-02-01,CUST-8682,Jonathan Jordan,PROD-552,Mouse,5,1186.93,East,Ashley Pena,Completed,5934.65
+ORD-000556,2025-04-15,CUST-5256,Mary Henry,PROD-469,Unknown Product,9,1119.41,East,Heather Bowers,Shipped,10074.69
+ORD-000402,2025-10-04,CUST-2293,David Middleton,PROD-504,Laptop,1,1146.73,Central,Logan Brown,Pending,1146.73
+ORD-000703,2025-01-12,CUST-7959,Jeffrey Hartman,PROD-719,Laptop,10,1001.33,South,George Alvarez,Shipped,10013.3
+ORD-000477,2025-10-20,CUST-3611,Anthony Moody,PROD-525,Router,9,812.8,East,Michael Powell,Pending,7315.2
+ORD-000772,2024-07-26,CUST-6616,Francis Alexander,PROD-771,Headphones,8,1190.78,Central,Chase Hill,Cancelled,9526.24
+ORD-000106,2025-06-02,CUST-7798,Dennis Moody,PROD-448,Router,5,1642.89,East,Regina Gonzalez,Shipped,8214.45
+ORD-000566,2025-06-01,CUST-5463,Joe Rivera,PROD-661,Printer,3,1939.39,Central,Anthony Bauer,Pending,5818.17
+ORD-000390,2025-05-25,CUST-7783,Joseph Smith,PROD-604,Webcam,6,1096.59,North,Jessica Bowen,Cancelled,6579.54
+ORD-000002,2025-02-12,CUST-1520,Javier Johnson,PROD-130,Desktop,4,473.0,Central,Jonathan Johnson,Completed,1892.0
+ORD-000562,2025-01-21,CUST-1378,Jaime Lang,PROD-228,Keyboard,5,1881.47,North,Andrew Villanueva,Pending,9407.35
+ORD-000932,2024-01-06,CUST-6569,Janet Shelton,PROD-547,Monitor,7,57.87,Central,Marco Davis,Shipped,405.09
+ORD-000081,2025-09-28,CUST-8434,Christian Martinez,PROD-377,Mouse,5,468.77,South,Kristy Robinson,Shipped,2343.85
+ORD-000206,2025-01-20,CUST-9238,Dominique Hines,PROD-989,Laptop,2,1041.02,East,Taylor Hernandez,Pending,2082.04
+ORD-000035,2024-02-02,CUST-5002,Amy Silva,PROD-478,Mouse,3,881.99,Central,Sarah Moore,Shipped,2645.97
+ORD-000943,2025-01-19,CUST-5578,Deborah Dominguez,PROD-999,Webcam,4,1224.79,East,Victoria Gray,Shipped,4899.16
+ORD-000776,2024-05-04,CUST-2915,Stephanie Soto,PROD-142,Headphones,10,261.68,East,Jill Kelly,Shipped,2616.8
+ORD-000509,2024-11-26,CUST-2263,Joshua Wells,PROD-626,Mouse,4,308.98,South,Michael Mccoy,Shipped,1235.92
+ORD-000428,2024-01-02,CUST-4187,Christina Brewer PhD,PROD-612,Desktop,7,1064.38,West,Ryan Lamb,Completed,7450.66
+ORD-000455,2024-02-27,CUST-4389,William Barry,PROD-770,Printer,6,733.05,North,Jessica Valdez,Pending,4398.3
+ORD-000367,2025-09-10,CUST-9780,Justin Delgado,PROD-466,Keyboard,8,623.53,East,John Mckinney,Completed,4988.24
+ORD-000092,2024-06-21,CUST-9922,Katherine Chang,PROD-330,Monitor,5,1655.0,North,Maria Henry,Completed,8275.0
+ORD-000340,2024-07-12,CUST-2678,Johnny Brown,PROD-205,Headphones,6,1763.17,South,Jason Washington,Cancelled,10579.02
+ORD-000898,2025-06-20,CUST-9089,Suzanne Gonzalez,PROD-410,Keyboard,4,1118.09,North,Donna Henry,Shipped,4472.36
+ORD-000565,2025-02-06,CUST-5655,Sherry Figueroa,PROD-553,Monitor,3,1058.22,South,Robert Jones,Completed,3174.66
+ORD-000346,2024-05-20,CUST-2163,Kimberly Maldonado,PROD-640,Laptop,6,1868.51,South,Tiffany Murray,Cancelled,11211.06
+ORD-000777,2024-08-31,CUST-1568,Michelle Lambert,PROD-781,Headphones,6,304.41,West,Valerie Campos,Pending,1826.46
+ORD-000242,2024-02-27,CUST-2845,Caroline David,PROD-438,Monitor,8,1300.09,South,Matthew Le,Completed,10400.72
+ORD-000014,2024-09-23,CUST-2876,Zachary Hicks,PROD-798,Router,5,1539.51,East,Anthony Rodriguez,Completed,7697.55
+ORD-000316,2025-05-08,CUST-7852,Gail Hines,PROD-710,Monitor,10,773.58,South,Nathaniel Singh MD,Cancelled,7735.8
+ORD-000601,2025-07-01,CUST-6319,Tammy Carlson,PROD-965,Headphones,7,1530.73,West,James Anderson,Shipped,10715.11
+ORD-000388,2025-10-15,CUST-2453,Carlos Jones,PROD-941,Headphones,8,32.68,South,Nicholas Garcia,Pending,261.44
+ORD-000274,2025-05-07,CUST-7841,Sherry Woods,PROD-402,Monitor,4,666.43,West,Victor Morris,Pending,2665.72
+ORD-000167,2025-10-25,CUST-5634,Nicole Parrish,PROD-496,Webcam,6,1361.01,Unknown,Tracy Burke,Shipped,8166.06
+ORD-000841,2025-09-07,CUST-9605,Nancy Morales,PROD-357,Printer,2,483.77,North,Michael Gardner,Shipped,967.54
+ORD-000021,2024-08-11,CUST-9479,David Bradley,PROD-562,Desktop,4,457.15,East,Nicholas Cabrera,Completed,1828.6
+ORD-000647,2024-08-16,CUST-7235,Eddie Adams,PROD-144,Monitor,6,1135.33,South,Denise Wallace,Pending,6811.98
+ORD-000819,2024-01-04,CUST-7374,Amy Wheeler,PROD-599,Desktop,10,1353.3,Central,Claire Greene,Cancelled,13533.0
+ORD-000485,2025-09-02,CUST-5127,Michelle Fletcher,PROD-671,Desktop,10,1645.02,East,Steven York,Cancelled,16450.2
+ORD-000505,2024-03-29,CUST-8448,Steven Howard,PROD-147,Laptop,6,215.42,Central,Travis Hull,Shipped,1292.52
+ORD-000832,2024-05-22,CUST-9457,Andrew Cruz,PROD-983,Monitor,10,1003.42,West,Michael Mosley,Shipped,10034.2
+ORD-000244,2025-08-06,CUST-2421,Marilyn Wang,PROD-510,Desktop,3,1963.55,West,Mark Jimenez,Shipped,5890.65
+ORD-000567,2025-02-22,CUST-8480,Roberto Bartlett,PROD-746,Cable,7,1051.69,Central,Jerry Sullivan,Shipped,7361.83
+ORD-000876,2024-02-05,CUST-7248,Stephen Miller,PROD-194,Webcam,5,364.24,Unknown,Christopher Mullen,Completed,1821.2
+ORD-000563,2024-05-14,CUST-2687,Bradley Davis,PROD-197,Desktop,8,1101.38,North,Patricia Ferguson,Cancelled,8811.04
+ORD-000687,2024-06-01,CUST-7646,Anne Hardy,PROD-937,Desktop,6,1116.74,North,Chelsey Fox,Shipped,6700.44
+ORD-000958,2025-06-30,CUST-8314,Mr. Scott Miller,PROD-692,Desktop,2,1949.31,North,Sharon Lester,Cancelled,3898.62
+ORD-000190,2025-07-12,CUST-1783,Joanna Pacheco,PROD-986,Headphones,5,257.71,East,Erica Alvarez,Cancelled,1288.55
+ORD-000976,2024-12-22,CUST-2071,Brandi Thompson,PROD-221,Monitor,3,1591.85,South,Erin Campbell,Cancelled,4775.55
+ORD-000700,2025-12-08,CUST-6902,Sheila Perez,PROD-960,Webcam,1,584.06,South,Lindsey Smith,Pending,584.06
+ORD-000511,2025-11-13,CUST-8848,Nathan Wilson,PROD-315,Cable,3,1298.05,West,Brian Gonzalez,Completed,3894.15
+ORD-000475,2025-10-21,CUST-3536,Eric Manning,PROD-140,Monitor,6,1197.79,Central,Erica Daniel,Shipped,7186.74
+ORD-000857,2024-09-20,CUST-5361,Christina Martinez,PROD-394,Printer,7,269.1,South,Amy Taylor,Pending,1883.7
+ORD-000748,2025-05-18,CUST-4173,Lindsey Rivera,PROD-215,Monitor,8,1000.05,South,Brian Chaney,Completed,8000.4
+ORD-000022,2025-07-29,CUST-4770,Beth Keller,PROD-702,Keyboard,1,151.28,North,Unassigned,Pending,151.28
+ORD-000460,2025-08-17,CUST-8381,John Guerrero,PROD-568,Cable,9,277.93,West,Joshua Lopez,Completed,2501.37
+ORD-000956,2025-09-19,CUST-1393,John Esparza,PROD-706,Headphones,5,501.84,West,Taylor Harris,Pending,2509.2
+ORD-000386,2025-04-15,CUST-1029,Michael Young,PROD-818,Cable,7,1703.01,Central,Michele Smith,Completed,11921.07
+ORD-000806,2024-07-30,CUST-7219,Lori Mitchell,PROD-534,Unknown Product,9,462.83,North,Jonathan York,Shipped,4165.47
+ORD-000344,2024-12-23,CUST-1439,Vincent Novak,PROD-968,Mouse,4,1040.32,Central,Michael Henry,Pending,4161.28
+ORD-000770,2024-01-20,CUST-5803,Linda Miller,PROD-526,Router,3,953.07,West,Angel Meyer,Cancelled,2859.21
+ORD-000131,2024-01-29,CUST-5583,James Thomas,PROD-133,Headphones,4,892.33,South,Kylie Sparks,Shipped,3569.32
+ORD-000872,2024-03-14,CUST-2545,Nancy Goodwin,PROD-436,Laptop,5,1365.81,North,Michele Mullins,Cancelled,6829.05
+ORD-000088,2025-04-08,CUST-8025,Kimberly Webb,PROD-412,Cable,10,129.86,North,Nicholas Adams,Pending,1298.6
+ORD-000331,2024-10-10,CUST-6362,Brenda Hinton,PROD-695,Laptop,2,1464.55,West,Kathryn Mccann,Shipped,2929.1
+ORD-000467,2024-02-15,CUST-6771,Jessica Osborn DDS,PROD-675,Printer,10,1145.57,West,Deanna Bartlett,Shipped,11455.7
+ORD-000122,2025-05-12,CUST-5689,Charles Ryan MD,PROD-894,Keyboard,10,1605.84,South,Kimberly Gibson,Pending,16058.4
+ORD-000861,2024-11-13,CUST-1745,Danielle Murphy,PROD-105,Mouse,9,1243.12,East,Stephanie Vargas,Cancelled,11188.08

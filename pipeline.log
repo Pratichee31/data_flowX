@@ -1,0 +1,154 @@
+2025-12-17 00:40:20,742 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:20,742 - __main__ - INFO - MOCK DATA GENERATION STARTED
+2025-12-17 00:40:20,742 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:20,865 - __main__ - INFO - Initialized SalesDataGenerator with 1000 records and 15.0% error rate
+2025-12-17 00:40:20,865 - __main__ - INFO - Starting data generation: 1000 records
+2025-12-17 00:40:21,431 - __main__ - WARNING - Injected 50 duplicate records
+2025-12-17 00:40:21,451 - __main__ - INFO - Successfully generated 1050 records and saved to data/raw_sales_data.csv
+2025-12-17 00:40:21,454 - __main__ - WARNING - Data quality report: 47 null values detected across all columns
+2025-12-17 00:40:21,454 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:21,454 - __main__ - INFO - GENERATION SUMMARY
+2025-12-17 00:40:21,455 - __main__ - INFO - Total records generated: 1050
+2025-12-17 00:40:21,455 - __main__ - INFO - Columns: order_id, order_date, customer_id, customer_name, product_id, product_name, quantity, unit_price, region, sales_rep, status
+2025-12-17 00:40:21,456 - __main__ - INFO - Null values per column:
+2025-12-17 00:40:21,458 - __main__ - WARNING -   - customer_name: 11 nulls (1.0%)
+2025-12-17 00:40:21,458 - __main__ - WARNING -   - product_name: 16 nulls (1.5%)
+2025-12-17 00:40:21,459 - __main__ - WARNING -   - region: 10 nulls (1.0%)
+2025-12-17 00:40:21,459 - __main__ - WARNING -   - sales_rep: 10 nulls (1.0%)
+2025-12-17 00:40:21,459 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:21,460 - __main__ - INFO - Mock data generation completed successfully
+2025-12-17 00:40:29,448 - __main__ - INFO - ETL Pipeline initialized: data/raw_sales_data.csv -> data/sales_data.db
+2025-12-17 00:40:29,449 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:29,449 - __main__ - INFO - ETL PIPELINE EXECUTION STARTED
+2025-12-17 00:40:29,449 - __main__ - INFO - Timestamp: 2025-12-17 00:40:29
+2025-12-17 00:40:29,450 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:29,450 - __main__ - INFO - [EXTRACT] Reading data from data/raw_sales_data.csv
+2025-12-17 00:40:29,484 - __main__ - INFO - [EXTRACT] Successfully loaded 1050 records
+2025-12-17 00:40:29,485 - __main__ - INFO - [EXTRACT] Columns: order_id, order_date, customer_id, customer_name, product_id, product_name, quantity, unit_price, region, sales_rep, status
+2025-12-17 00:40:29,487 - __main__ - WARNING - [EXTRACT] Detected 73 null values in raw data
+2025-12-17 00:40:29,488 - __main__ - INFO - [TRANSFORM] Starting data transformation
+2025-12-17 00:40:29,488 - __main__ - INFO - [TRANSFORM] Removing duplicate records...
+2025-12-17 00:40:29,494 - __main__ - WARNING - [TRANSFORM] Removed 50 duplicate records
+2025-12-17 00:40:29,494 - __main__ - INFO - [TRANSFORM] Handling missing values...
+2025-12-17 00:40:29,497 - __main__ - WARNING - [TRANSFORM] Filled 10 missing customer names
+2025-12-17 00:40:29,499 - __main__ - WARNING - [TRANSFORM] Filled 15 missing product names
+2025-12-17 00:40:29,500 - __main__ - WARNING - [TRANSFORM] Filled 9 missing regions
+2025-12-17 00:40:29,501 - __main__ - WARNING - [TRANSFORM] Filled 10 missing sales reps
+2025-12-17 00:40:29,503 - __main__ - INFO - [TRANSFORM] Fixing data types...
+2025-12-17 00:40:29,504 - __main__ - WARNING - [TRANSFORM] Found 24 invalid quantity values, setting to 1
+2025-12-17 00:40:29,506 - __main__ - WARNING - [TRANSFORM] Removing 19 records with negative prices
+2025-12-17 00:40:29,509 - __main__ - INFO - [TRANSFORM] Standardizing date formats...
+2025-12-17 00:40:29,514 - __main__ - WARNING - [TRANSFORM] Found 22 invalid dates, removing records
+2025-12-17 00:40:29,520 - __main__ - INFO - [TRANSFORM] Calculating Total Revenue...
+2025-12-17 00:40:29,522 - __main__ - INFO - [TRANSFORM] Added 'total_revenue' column
+2025-12-17 00:40:29,523 - __main__ - WARNING - [TRANSFORM] Removing 10 outlier records (price > $10,000)
+2025-12-17 00:40:29,525 - __main__ - INFO - [TRANSFORM] Transformation complete: 1050 -> 949 records
+2025-12-17 00:40:29,525 - __main__ - INFO - [TRANSFORM] Data quality improved: 44 nulls fixed, 50 duplicates removed
+2025-12-17 00:40:29,525 - __main__ - INFO - [VALIDATE] Starting data validation...
+2025-12-17 00:40:29,526 - __main__ - INFO - [VALIDATE] PASSED: No nulls in order_id
+2025-12-17 00:40:29,527 - __main__ - INFO - [VALIDATE] PASSED: No nulls in order_date
+2025-12-17 00:40:29,529 - __main__ - INFO - [VALIDATE] PASSED: No nulls in quantity
+2025-12-17 00:40:29,529 - __main__ - INFO - [VALIDATE] PASSED: No nulls in unit_price
+2025-12-17 00:40:29,530 - __main__ - INFO - [VALIDATE] PASSED: All quantities are positive
+2025-12-17 00:40:29,530 - __main__ - INFO - [VALIDATE] PASSED: All prices are positive
+2025-12-17 00:40:29,531 - __main__ - INFO - [VALIDATE] PASSED: No duplicate order IDs
+2025-12-17 00:40:29,535 - __main__ - INFO - [VALIDATE] PASSED: Date range is reasonable (2023-12-18 00:00:00 to 2025-12-14 00:00:00)
+2025-12-17 00:40:29,538 - __main__ - INFO - [VALIDATE] Data completeness: 100.00%
+2025-12-17 00:40:29,605 - __main__ - INFO - [LOAD] Starting data load...
+2025-12-17 00:40:29,606 - __main__ - INFO - [LOAD] Writing to SQLite database: data/sales_data.db
+2025-12-17 00:40:29,636 - __main__ - INFO - [LOAD] Successfully loaded 949 records to database
+2025-12-17 00:40:29,643 - __main__ - INFO - [LOAD] Created index on order_id
+2025-12-17 00:40:29,643 - __main__ - INFO - [LOAD] Saving clean CSV backup: data/clean_sales_data.csv
+2025-12-17 00:40:29,653 - __main__ - INFO - [LOAD] Successfully saved clean data to data/clean_sales_data.csv
+2025-12-17 00:40:29,653 - __main__ - INFO - [LOAD] Load complete
+2025-12-17 00:40:29,654 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:29,654 - __main__ - INFO - ETL PIPELINE EXECUTION COMPLETED
+2025-12-17 00:40:29,654 - __main__ - INFO - Execution time: 0.20 seconds
+2025-12-17 00:40:29,655 - __main__ - INFO - 
+2025-12-17 00:40:29,655 - __main__ - INFO - PIPELINE STATISTICS:
+2025-12-17 00:40:29,655 - __main__ - INFO -   - Records Input:       1050
+2025-12-17 00:40:29,655 - __main__ - INFO -   - Duplicates Removed:  50
+2025-12-17 00:40:29,656 - __main__ - INFO -   - Nulls Fixed:         44
+2025-12-17 00:40:29,656 - __main__ - INFO -   - Invalid Records:     51
+2025-12-17 00:40:29,656 - __main__ - INFO -   - Records Output:      949
+2025-12-17 00:40:29,657 - __main__ - INFO -   - Data Quality Score:  90.4%
+2025-12-17 00:40:29,657 - __main__ - INFO - 
+2025-12-17 00:40:29,659 - __main__ - INFO - ================================================================================
+2025-12-17 00:40:29,660 - __main__ - INFO - Pipeline completed successfully
+2025-12-17 00:41:36,002 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:36,003 - __main__ - INFO - MOCK DATA GENERATION STARTED
+2025-12-17 00:41:36,003 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:36,117 - __main__ - INFO - Initialized SalesDataGenerator with 1000 records and 15.0% error rate
+2025-12-17 00:41:36,117 - __main__ - INFO - Starting data generation: 1000 records
+2025-12-17 00:41:36,663 - __main__ - WARNING - Injected 50 duplicate records
+2025-12-17 00:41:36,676 - __main__ - INFO - Successfully generated 1050 records and saved to data/raw_sales_data.csv
+2025-12-17 00:41:36,678 - __main__ - WARNING - Data quality report: 47 null values detected across all columns
+2025-12-17 00:41:36,678 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:36,678 - __main__ - INFO - GENERATION SUMMARY
+2025-12-17 00:41:36,679 - __main__ - INFO - Total records generated: 1050
+2025-12-17 00:41:36,679 - __main__ - INFO - Columns: order_id, order_date, customer_id, customer_name, product_id, product_name, quantity, unit_price, region, sales_rep, status
+2025-12-17 00:41:36,679 - __main__ - INFO - Null values per column:
+2025-12-17 00:41:36,681 - __main__ - WARNING -   - customer_name: 11 nulls (1.0%)
+2025-12-17 00:41:36,681 - __main__ - WARNING -   - product_name: 16 nulls (1.5%)
+2025-12-17 00:41:36,681 - __main__ - WARNING -   - region: 10 nulls (1.0%)
+2025-12-17 00:41:36,681 - __main__ - WARNING -   - sales_rep: 10 nulls (1.0%)
+2025-12-17 00:41:36,681 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:36,682 - __main__ - INFO - Mock data generation completed successfully
+2025-12-17 00:41:43,649 - __main__ - INFO - ETL Pipeline initialized: data/raw_sales_data.csv -> data/sales_data.db
+2025-12-17 00:41:43,649 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:43,650 - __main__ - INFO - ETL PIPELINE EXECUTION STARTED
+2025-12-17 00:41:43,650 - __main__ - INFO - Timestamp: 2025-12-17 00:41:43
+2025-12-17 00:41:43,650 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:43,650 - __main__ - INFO - [EXTRACT] Reading data from data/raw_sales_data.csv
+2025-12-17 00:41:43,702 - __main__ - INFO - [EXTRACT] Successfully loaded 1050 records
+2025-12-17 00:41:43,702 - __main__ - INFO - [EXTRACT] Columns: order_id, order_date, customer_id, customer_name, product_id, product_name, quantity, unit_price, region, sales_rep, status
+2025-12-17 00:41:43,704 - __main__ - WARNING - [EXTRACT] Detected 73 null values in raw data
+2025-12-17 00:41:43,704 - __main__ - INFO - [TRANSFORM] Starting data transformation
+2025-12-17 00:41:43,705 - __main__ - INFO - [TRANSFORM] Removing duplicate records...
+2025-12-17 00:41:43,707 - __main__ - WARNING - [TRANSFORM] Removed 50 duplicate records
+2025-12-17 00:41:43,708 - __main__ - INFO - [TRANSFORM] Handling missing values...
+2025-12-17 00:41:43,711 - __main__ - WARNING - [TRANSFORM] Filled 10 missing customer names
+2025-12-17 00:41:43,712 - __main__ - WARNING - [TRANSFORM] Filled 15 missing product names
+2025-12-17 00:41:43,713 - __main__ - WARNING - [TRANSFORM] Filled 9 missing regions
+2025-12-17 00:41:43,715 - __main__ - WARNING - [TRANSFORM] Filled 10 missing sales reps
+2025-12-17 00:41:43,717 - __main__ - INFO - [TRANSFORM] Fixing data types...
+2025-12-17 00:41:43,718 - __main__ - WARNING - [TRANSFORM] Found 24 invalid quantity values, setting to 1
+2025-12-17 00:41:43,719 - __main__ - WARNING - [TRANSFORM] Removing 19 records with negative prices
+2025-12-17 00:41:43,720 - __main__ - INFO - [TRANSFORM] Standardizing date formats...
+2025-12-17 00:41:43,725 - __main__ - WARNING - [TRANSFORM] Found 22 invalid dates, removing records
+2025-12-17 00:41:43,730 - __main__ - INFO - [TRANSFORM] Calculating Total Revenue...
+2025-12-17 00:41:43,732 - __main__ - INFO - [TRANSFORM] Added 'total_revenue' column
+2025-12-17 00:41:43,733 - __main__ - WARNING - [TRANSFORM] Removing 10 outlier records (price > $10,000)
+2025-12-17 00:41:43,734 - __main__ - INFO - [TRANSFORM] Transformation complete: 1050 -> 949 records
+2025-12-17 00:41:43,735 - __main__ - INFO - [TRANSFORM] Data quality improved: 44 nulls fixed, 50 duplicates removed
+2025-12-17 00:41:43,735 - __main__ - INFO - [VALIDATE] Starting data validation...
+2025-12-17 00:41:43,736 - __main__ - INFO - [VALIDATE] PASSED: No nulls in order_id
+2025-12-17 00:41:43,736 - __main__ - INFO - [VALIDATE] PASSED: No nulls in order_date
+2025-12-17 00:41:43,737 - __main__ - INFO - [VALIDATE] PASSED: No nulls in quantity
+2025-12-17 00:41:43,737 - __main__ - INFO - [VALIDATE] PASSED: No nulls in unit_price
+2025-12-17 00:41:43,738 - __main__ - INFO - [VALIDATE] PASSED: All quantities are positive
+2025-12-17 00:41:43,738 - __main__ - INFO - [VALIDATE] PASSED: All prices are positive
+2025-12-17 00:41:43,739 - __main__ - INFO - [VALIDATE] PASSED: No duplicate order IDs
+2025-12-17 00:41:43,742 - __main__ - INFO - [VALIDATE] PASSED: Date range is reasonable (2023-12-18 00:00:00 to 2025-12-14 00:00:00)
+2025-12-17 00:41:43,745 - __main__ - INFO - [VALIDATE] Data completeness: 100.00%
+2025-12-17 00:41:43,750 - __main__ - INFO - [LOAD] Starting data load...
+2025-12-17 00:41:43,750 - __main__ - INFO - [LOAD] Writing to SQLite database: data/sales_data.db
+2025-12-17 00:41:43,857 - __main__ - INFO - [LOAD] Successfully loaded 949 records to database
+2025-12-17 00:41:43,892 - __main__ - INFO - [LOAD] Created index on order_id
+2025-12-17 00:41:43,893 - __main__ - INFO - [LOAD] Saving clean CSV backup: data/clean_sales_data.csv
+2025-12-17 00:41:43,904 - __main__ - INFO - [LOAD] Successfully saved clean data to data/clean_sales_data.csv
+2025-12-17 00:41:43,904 - __main__ - INFO - [LOAD] Load complete
+2025-12-17 00:41:43,904 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:43,905 - __main__ - INFO - ETL PIPELINE EXECUTION COMPLETED
+2025-12-17 00:41:43,905 - __main__ - INFO - Execution time: 0.26 seconds
+2025-12-17 00:41:43,905 - __main__ - INFO - 
+2025-12-17 00:41:43,906 - __main__ - INFO - PIPELINE STATISTICS:
+2025-12-17 00:41:43,906 - __main__ - INFO -   - Records Input:       1050
+2025-12-17 00:41:43,906 - __main__ - INFO -   - Duplicates Removed:  50
+2025-12-17 00:41:43,906 - __main__ - INFO -   - Nulls Fixed:         44
+2025-12-17 00:41:43,907 - __main__ - INFO -   - Invalid Records:     51
+2025-12-17 00:41:43,907 - __main__ - INFO -   - Records Output:      949
+2025-12-17 00:41:43,907 - __main__ - INFO -   - Data Quality Score:  90.4%
+2025-12-17 00:41:43,907 - __main__ - INFO - 
+2025-12-17 00:41:43,910 - __main__ - INFO - ================================================================================
+2025-12-17 00:41:43,911 - __main__ - INFO - Pipeline completed successfully
